@@ -1,0 +1,172 @@
+cand	detector	sigma_um	sign_a	sign_b	i	j	k	offset_um	score	r1_ABAv3_um	r3_ABAv3_um	ambiguity_ABAv3	r1_YoPro99_um	r3_YoPro99_um	ambiguity_YoPro99	x_mm	y_mm	z_mm	hemi	label	label_name	region	context_200um	dist_saturated_um	nearest_ref	nearest_ref_um	tier_ABAv3	tier_YoPro99
+S001	corner	25	0	0	225	281	204	115	1	9.79	3.46	0.758	5.9	2.39	0.523	-0.075	-0.8	2.28	mid	V3-L	left third ventricle	VS	V3 45%; V3 23%; chpl 13%	746	fTRE:3V_dorsal_center	334	point	point
+S002	corner	25	0	0	231	282	204	106	1	9.42	3.26	0.784	6.1	2.21	0.488	0.075	-0.775	2.28	mid	V3-R	right third ventricle	VS	V3 48%; V3 16%; vhc 10%	742	fTRE:3V_dorsal_center	339	point	point
+S003	blob	50	0	0	212	417	70	70.7	1	36.9	4.57	0	14.5	3.55	0.659	-0.4	2.6	-1.08	L	TTv-L	left Taenia tecta, ventral part	OLF	TTv 73%; OLF 0%	0	fTRE:LV_anteromedial	2.64e+03	good	point
+S004	blob	50	0	0	245	417	68.5	55.9	1	37.2	4.49	0	13	3.65	0.693	0.425	2.6	-1.13	R	TTv-R	right Taenia tecta, ventral part	OLF	TTv 68%; OLF 0%	0	generated:P02	2.8e+03	good	point
+S005	corner	25	0	0	297	435	150	115	1	14.6	1.86	0.853	8.87	3.63	0.714	1.73	3.05	0.925	R	OLF-R	right Olfactory areas	OLF	OLF 31%; ORBl1 25%; AON 16%	0	fTRE:RV_anteromedial	2.19e+03	point	point
+S006	corner	25	0	0	253	284	190	127	1	14.1	4.23	0.69	6.79	2.84	0.55	0.625	-0.725	1.93	R	sm-R	right stria medullaris	fiber tracts	V3 31%; AD 27%; sm 18%	1.13e+03	generated:P12	262	point	point
+S007	corner	25	0	0	202	284	188	115	1	16.3	3.55	0.672	9.49	3.46	0.446	-0.65	-0.725	1.88	L	AD-L	left Anterodorsal nucleus	TH	AD 34%; V3 26%; sm 24%	1.16e+03	generated:P11	238	point	point
+S008	blob	50	0	0	246	280	204	82.9	1	31.6	7.33	0.909	16.6	3.41	0.945	0.45	-0.825	2.28	R	DG-mo-R	right Dentate gyrus, molecular layer	HPF	DG-mo 46%; DG-sg 20%; fi 8%	881	fTRE:3V_dorsal_center	531	good	point
+S009	blob	50	0	0	212	452	208	146	1	23	7.09	0.849	11.6	3.62	0.624	-0.4	3.48	2.38	L	FRP1-L	left Frontal pole, layer 1	Isocortex	FRP1 54%; OLF 11%; ORBm1 5%	202	fTRE:LV_anteromedial	2.64e+03	point	point
+S010	corner	25	0	0	252	278	200	82.9	1	24	3.59	0.468	11.8	1.61	0.49	0.6	-0.875	2.18	R	DG-mo-R	right Dentate gyrus, molecular layer	HPF	DG-mo 43%; DG-sg 19%; fi 5%	1.04e+03	generated:P12	396	point	point
+S011	corner	25	0	0	204	278	201	103	1	22.8	3.74	0.545	14.3	1.66	0.926	-0.6	-0.875	2.2	L	DG-mo-L	left Dentate gyrus, molecular layer	HPF	DG-mo 44%; DG-sg 23%; fi 5%	1e+03	generated:P11	414	point	point
+S012	blob	50	0	0	244	452	208	146	1	22.5	7.29	0	12.4	3.8	0.779	0.4	3.48	2.38	R	FRP1-R	right Frontal pole, layer 1	Isocortex	FRP1 56%; OLF 12%; FRP2/3 4%	236	fTRE:RV_anteromedial	2.59e+03	point	point
+S013	corner	25	0	0	208	422	72	173	1	15.4	2.28	0.792	10.1	2.73	0.666	-0.5	2.73	-1.03	L	TTv-L	left Taenia tecta, ventral part	OLF	TTv 60%; MOB 17%; OLF 2%	0	fTRE:LV_anteromedial	2.66e+03	point	point
+S014	corner	25	0	0	272	425	160	146	1	22.1	4.26	0.824	19	3.22	0.85	1.1	2.8	1.18	R	OLF-R	right Olfactory areas	OLF	OLF 33%; ORBvl1 23%; AON 22%; ORBl1 21%	0	fTRE:RV_anteromedial	1.7e+03	point	point
+S015	blob	300	0	0	93.5	93.5	110	938	1	164	142		70.6	54.9		-3.35	-5.47	-0.075	L	FL-L	left Flocculus	CB	FL 80%; PFL 20%	2.39e+03	generated:P23	977	weak	weak
+S016	corner	25	0	0	177	7	135	150	1	26.4	4.72		44.4	1.84		-1.27	-7.65	0.55	L	UVU-L	left Uvula (IX)	CB	UVU 80%; COPY 3%; arb 1%	1.03e+03	generated:P29	1.61e+03	good	good
+S017	corner	25	0	0	295	449	188	141	1	19.8	2.74	0.927	36.5	2.52	0.972	1.68	3.4	1.88	R	OLF-R	right Olfactory areas	OLF	MOB 38%; MOs1 18%; OLF 14%; ORBl1 13%	103	fTRE:RV_anteromedial	2.53e+03	point	good
+S018	blob	100	0	0	342	114	154	206	1	69.3	23.2	0.777	58.7	9.95	0.918	2.85	-4.97	1.03	R	SIM-R	right Simple lobule	CB	SIM 66%; CUL4, 5 27%; arb 5%	1.98e+03	generated:P24	857	weak	weak
+S019	blob	100	0	0	114	114	156	235	1	71.1	22.9	0.806	59.1	9.6	0.964	-2.85	-4.97	1.08	L	SIM-L	left Simple lobule	CB	SIM 78%; CUL4, 5 20%; arb 2%	1.96e+03	fTRE:cerebellum_L_lateral	688	weak	weak
+S020	corner	25	0	0	184	424	161	150	1	24.5	5.41	0.853	19	3.91	0.819	-1.1	2.78	1.2	L	ORBvl1-L	left Orbital area, ventrolateral part, layer 1	Isocortex	ORBvl1 31%; OLF 30%; ORBl1 23%; AON 13%	25	fTRE:LV_anteromedial	1.63e+03	point	point
+S021	corner	25	0	0	229	133	259	0	1	16	4.44	0.492	7.79	4.7	0.545	0.025	-4.5	3.65	mid	SCzo-R	right Superior colliculus, zonal layer	MB	SCsg 20%; SCop 17%; SCzo 14%; SCzo 12%	3.29e+03	generated:P06	1.54e+03	point	point
+S022	corner	25	0	0	226	284	195	127	1	14.6	5.56	0.904	11.1	3.6	0.843	-0.05	-0.725	2.05	mid	V3-L	left third ventricle	VS	V3 24%; chpl 23%; V3 15%	861	fTRE:3V_dorsal_center	254	point	point
+S023	blob	300	0	0	362	93.5	110	938	1	164	141		73.5	53.9		3.35	-5.47	-0.075	R	FL-R	right Flocculus	CB	FL 78%; PFL 22%	2.4e+03	generated:P24	977	weak	weak
+S024	corner	25	0	0	226	434	207	100	1	20.6	3.68	0.324	17.8	2.02	0.54	-0.05	3.03	2.35	mid	PL1-L	left Prelimbic area, layer 1	Isocortex	PL1 38%; PL1 27%; ORBm1 11%; PL2/3 10%	221	fTRE:RV_anteromedial	2.28e+03	point	point
+S025	blob	50	0	0	220	423	153	103	1	113	6.25	0.976	42.6	3.12	0.981	-0.2	2.75	1	L	ORBvl1-L	left Orbital area, ventrolateral part, layer 1	Isocortex	ORBm1 31%; ORBvl1 28%; MOB 18%; OLF 11%	25	fTRE:LV_anteromedial	1.67e+03	weak	good
+S026	corner	25	0	0	158	433	148	86.6	1	17.8	1.96	0.929	13.3	4.25	0.813	-1.75	3	0.875	L	OLF-L	left Olfactory areas	OLF	ORBl1 27%; OLF 27%; AON 20%	0	fTRE:LV_anteromedial	2.08e+03	point	point
+S027	blob	50	0	0	234	426	157	93.5	1	131	5.89	0.984	32.3	3.26	0	0.15	2.83	1.1	R	ORBm1-R	right Orbital area, medial part, layer 1	Isocortex	ORBm1 39%; ORBvl1 20%; MOB 16%	0	fTRE:RV_anteromedial	1.77e+03	weak	good
+S028	corner	25	0	0	209	390	57	150	1	26.7	4.34	0.829	18.1	3.35	0.423	-0.475	1.93	-1.4	L	OT-L	left Olfactory tubercle	STR	OT 56%; OLF 10%; TTv 7%	115	generated:P02	2.35e+03	good	point
+S029	corner	50	0	0	368	86	162	150	1	16.8	8.59	0	20.3	4.24	0.987	3.5	-5.67	1.23	R	ANcr1-R	right Crus 1	CB	ANcr1 66%; ANcr2 19%; arb 7%	1.77e+03	fTRE:cerebellum_R_lateral	233	point	point
+S030	corner	25	0	0	227	318	97	55.9	1	10.6	7.38	0.771	8.62	4.33	0.718	-0.025	0.125	-0.4	mid	MEPO-L	left Median preoptic nucleus	HY	HY 26%; HY 18%; MEPO 13%; MEPO 10%	1.38e+03	generated:P02	358	point	point
+S031	corner	50	0	0	87	85	162	135	1	16.6	8.86	0.247	19.7	4.27	0.966	-3.52	-5.7	1.23	L	ANcr1-L	left Crus 1	CB	ANcr1 63%; ANcr2 26%; arb 5%	1.76e+03	fTRE:cerebellum_L_lateral	423	point	point
+S032	corner	25	0	0	280	8	138	106	1	26.5	5.34		38.9	1.48		1.3	-7.62	0.625	R	UVU-R	right Uvula (IX)	CB	UVU 66%; COPY 20%; arb 5%	985	generated:P30	1.54e+03	good	good
+S033	corner	25	0	0	246	390	57.5	125	1	26.3	4.24	0.792	20.6	2.59	0.898	0.45	1.93	-1.38	R	OT-R	right Olfactory tubercle	STR	OT 55%; OLF 12%; TTv 10%	103	generated:P02	2.34e+03	good	point
+S034	blob	100	0	0	242	274	208	255	1	65	36.2	0.699	58.2	19.5	0.349	0.35	-0.975	2.38	R	DG-mo-R	right Dentate gyrus, molecular layer	HPF	DG-mo 54%; DG-sg 32%; CA3 4%	912	fTRE:RH_rostral_tip	425	weak	weak
+S035	blob	200	0	0	230	120	208	424	1	131	92.3	0.505	122	59.5	0.774	0.05	-4.82	2.38	mid	AQ-R	right cerebral aqueduct	VS	AQ 70%; AQ 27%; PAG 3%	2.39e+03	fTRE:CA_lumen_center	429	weak	weak
+S036	blob	50	0	0	286	426	100	125	1	129	4.63	0.998	51.6	4.02	0.982	1.45	2.83	-0.325	R	AON-R	right Anterior olfactory nucleus	OLF	AON 54%; lot 40%	530	fTRE:RV_anteromedial	2.44e+03	weak	weak
+S037	blob	100	0	0	342	118	132	206	1	51.9	30.5	0.799	62.1	9.98	0.817	2.85	-4.87	0.475	R	FL-R	right Flocculus	CB	FL 76%; PFL 11%; arb 9%; CB 2%	2.28e+03	generated:P20	760	weak	weak
+S038	blob	100	0	0	212	274	208	187	1	63.7	38.3	0.657	56.6	19.1	0.255	-0.4	-0.975	2.38	L	DG-sg-L	left Dentate gyrus, granule cell layer	HPF	DG-mo 47%; DG-sg 37%; CA3 9%; DG-po 6%	899	fTRE:LH_rostral_tip	422	weak	weak
+S039	corner	25	0	0	244	308	110	144	1	17.6	7.9	0.769	13.7	5.56	0.757	0.4	-0.125	-0.075	R	HY-R	right Hypothalamus	HY	HY 28%; fx 20%; act 19%; fiber tracts 14%	1.52e+03	generated:P02	460	point	point
+S040	corner	25	0	0	243	309	137	173	1	20.9	7.39	0	15.7	5.15	0.67	0.375	-0.1	0.6	R	STR-R	right Striatum	STR	fx 31%; PT 13%; TRS 11%; LSv 10%	1.31e+03	generated:P02	778	point	point
+S041	corner	25	0	0	218	371	67	112	1	14	5.31	0	13.6	2.34	0.852	-0.25	1.45	-1.15	L	OT-L	left Olfactory tubercle	STR	OT 49%; STR 25%; SI 15%	361	generated:P02	1.79e+03	point	point
+S042	blob	200	0	0	230	124	202	100	1	139	86.9	0.43	125	56.4	0.653	0.05	-4.72	2.23	mid	AQ-R	right cerebral aqueduct	VS	AQ 73%; AQ 27%	2.44e+03	fTRE:CA_lumen_center	282	weak	weak
+S043	corner	25	0	0	206	309	111	122	1	21.7	5.66	0.511	9.14	3.54	0.713	-0.55	-0.1	-0.05	L	BAC-L	left Bed nucleus of the anterior commissure	PAL	BST 35%; act 20%; fx 13%; BAC 11%	1.54e+03	generated:P02	546	point	point
+S044	blob	100	0	0	242	416	142	235	1	112	40.6	0.661	67.3	14.4	0.924	0.35	2.58	0.725	R	OLF-R	right Olfactory areas	OLF	OLF 37%; ORBvl1 31%; MOB 11%; AON 9%	0	fTRE:RV_anteromedial	1.56e+03	weak	weak
+S045	corner	25	0	0	156	33.5	139	115	1	19.9	3.6	0.932	12.3	2.83	0.78	-1.8	-6.97	0.65	L	COPY-L	left Copula pyramidis	CB	COPY 47%; arb 18%; NOD 16%	877	generated:P25	796	point	point
+S046	blob	100	0	0	180	16.5	146	235	1	82.4	33.5		82.8	9.36		-1.2	-7.42	0.825	L	arb-L	left arbor vitae	fiber tracts	UVU 44%; arb 34%; COPY 21%	669	generated:P29	1.27e+03	weak	weak
+S047	blob	100	0	0	276	16.5	144	269	1	78.3	34		70.1	9.44		1.2	-7.42	0.775	R	UVU-R	right Uvula (IX)	CB	UVU 54%; arb 31%; COPY 16%	730	generated:P30	1.3e+03	weak	weak
+S048	corner	100	0	0	98.5	97.5	156	255	1	49.9	31.1	0.283	41.4	14.4	0.835	-3.25	-5.37	1.08	L	arb-L	left arbor vitae	fiber tracts	PFL 38%; ANcr1 37%; arb 17%; SIM 6%	1.82e+03	fTRE:cerebellum_L_lateral	279	good	good
+S049	blob	50	0	0	204	8.5	184	130	1	116	6.82		999	2.22		-0.6	-7.62	1.78	L	PYR-L	left Pyramus (VIII)	CB	PYR 86%; arb 13%	542	generated:P10	944	weak	weak
+S050	corner	100	0	0	358	94.5	156	300	1	48.4	31.9	0	35.2	15	0.713	3.25	-5.47	1.08	R	PFL-R	right Paraflocculus	CB	PFL 46%; arb 29%; ANcr1 23%; COPY 2%	1.77e+03	fTRE:cerebellum_R_lateral	459	good	good
+S051	blob	50	0	0	196	8.5	181	117	1	73.5	6.94		809	2.22		-0.8	-7.62	1.7	L	PYR-L	left Pyramus (VIII)	CB	PYR 87%; arb 13%	537	generated:P10	1.08e+03	weak	weak
+S052	blob	100	0	0	224	112	216	255	1	59.5	23	0.724	51.6	15.9	0.873	-0.1	-5.02	2.58	mid	AQ-L	left cerebral aqueduct	VS	AQ 66%; AQ 19%; PAG 13%; CENT2 2%	2.28e+03	fTRE:CA_lumen_center	682	weak	weak
+S053	blob	50	0	0	212	8.5	185	144	1	153	6.71		1.1e+03	2.22		-0.4	-7.62	1.8	L	PYR-L	left Pyramus (VIII)	CB	PYR 86%; arb 14%	555	generated:P10	834	weak	weak
+S054	corner	50	0	0	122	119	144	75	1	24.8	8.29	0.0311	20.1	3.43	0.873	-2.65	-4.85	0.775	L	CUL4, 5-L	left Lobules IV-V	CB	CUL4, 5 48%; arb 18%; mcp 14%	2.1e+03	generated:P23	832	point	point
+S055	blob	50	0	0	167	426	104	127	1	121	4.4	0.996	51.2	3.69	0.981	-1.52	2.83	-0.225	L	AON-L	left Anterior olfactory nucleus	OLF	AON 54%; lot 39%	483	fTRE:LV_anteromedial	2.26e+03	weak	weak
+S056	corner	25	0	0	191	269	204	75	1	30.6	3.73	0.969	22.1	1.95	0.91	-0.925	-1.1	2.28	L	DG-sg-L	left Dentate gyrus, granule cell layer	HPF	DG-mo 27%; CA3 25%; DG-sg 16%	1.31e+03	fTRE:LH_rostral_tip	398	good	point
+S057	blob	50	0	0	285	392	69	141	1	58.4	5.5	0.974	22	5.27	0.939	1.43	1.98	-1.1	R	OT-R	right Olfactory tubercle	STR	OT 47%; OLF 19%; AON 18%	846	fTRE:RV_anteromedial	2.62e+03	weak	point
+S058	blob	50	0	0	166	390	70	144	1	53.4	5.44	0.986	20.9	5.09	0.931	-1.55	1.93	-1.08	L	OT-L	left Olfactory tubercle	STR	OT 55%; OLF 21%; PIR 4%	981	fTRE:LV_anteromedial	2.45e+03	weak	point
+S059	corner	50	0	0	334	119	144	61.2	1	25.4	8.33	0.0453	19.4	3.32	0.844	2.65	-4.85	0.775	R	CUL4, 5-R	right Lobules IV-V	CB	CUL4, 5 46%; arb 18%; mcp 13%	2.1e+03	generated:P24	832	good	point
+S060	blob	300	0	0	286	480	186	854	1	221	114		107	42.2		1.45	4.18	1.83	R	MOB-R	right Main olfactory bulb	OLF	MOB 100%	802	fTRE:RV_anteromedial	3.17e+03	weak	weak
+S061	blob	50	0	0	290	389	70	144	1	53.1	5.67	0.984	31.1	5.14	0.955	1.55	1.9	-1.08	R	OT-R	right Olfactory tubercle	STR	OT 59%; OLF 20%; SI 6%; PIR 6%	988	fTRE:RV_anteromedial	2.61e+03	weak	good
+S062	blob	100	0	0	230	112	216	287	1	57.3	22.9	0.723	58.4	15.8	0.874	0.05	-5.02	2.58	mid	AQ-R	right cerebral aqueduct	VS	AQ 62%; AQ 27%; PAG 9%; CENT2 2%	2.28e+03	fTRE:CA_lumen_center	672	weak	weak
+S063	corner	25	0	0	261	368	163	112	1	27.3	3.5	0.963	25.7	2.76	0.909	0.825	1.38	1.25	R	CP-R	right Caudoputamen	STR	CP 50%; fa 36%; SEZ 7%; VL 3%	775	fTRE:RV_anteromedial	266	good	good
+S064	blob	300	0	0	170	480	186	854	1	222	114		113	41.5		-1.45	4.18	1.83	L	MOB-L	left Main olfactory bulb	OLF	MOB 100%	802	fTRE:LV_anteromedial	3.15e+03	weak	weak
+S065	corner	25	0	0	250	312	118	93.5	1	12.6	8.22	0.52	10.5	2.58	0.395	0.55	-0.025	0.125	R	BAC-R	right Bed nucleus of the anterior commissure	PAL	BST 33%; fx 17%; STR 13%; BAC 10%	1.41e+03	generated:P02	606	point	point
+S066	blob	50	0	0	332	344	53.5	82.9	1	109	5.63	0.993	27.3	4.24	0.918	2.6	0.775	-1.48	R	OT-R	right Olfactory tubercle	STR	OT 66%; lot 10%; PIR 9%	2.17e+03	generated:P02	3.07e+03	weak	good
+S067	blob	50	0	0	290	428	109	112	1	133	4.34	0.999	56.2	3.77	0.993	1.55	2.88	-0.1	R	AON-R	right Anterior olfactory nucleus	OLF	AON 54%; lot 37%	448	fTRE:RV_anteromedial	2.37e+03	weak	weak
+S068	corner	25	0	0	166	42	130	127	1	20.7	4.99	0.886	37.7	9.52	0.609	-1.55	-6.77	0.425	L	ECU-L	left External cuneate nucleus	MY	ECU 48%; V4r 33%; SPIV 5%; MY 5%	1.08e+03	generated:P25	752	point	good
+S069	blob	200	0	0	286	480	198	574	1	197	90.6		87.5	30.7		1.45	4.18	2.13	R	MOB-R	right Main olfactory bulb	OLF	MOB 100%	874	fTRE:RV_anteromedial	3.24e+03	weak	weak
+S070	blob	200	0	0	182	108	262	224	0.999	173	56.3		139	32.7		-1.15	-5.12	3.73	L	ICc-L	left Inferior colliculus, central nucleus	MB	ICe 49%; ICc 49%; ICd 1%	2.64e+03	fTRE:CA_lumen_center	2.15e+03	weak	weak
+S071	corner	25	0	0	288	42	130	127	0.999	18.5	4.57	0.868	38	9.03	0.553	1.5	-6.77	0.425	R	ECU-R	right External cuneate nucleus	MY	ECU 48%; V4r 30%; SPIV 9%; MY 5%	1.08e+03	generated:P26	764	point	good
+S072	blob	200	0	0	170	480	198	574	0.999	198	90.1		90.8	30.6		-1.45	4.18	2.13	L	MOB-L	left Main olfactory bulb	OLF	MOB 100%	874	fTRE:LV_anteromedial	3.23e+03	weak	weak
+S073	corner	50	0	0	228	278	209	90.1	0.999	18.6	9.24	0.723	12.6	5.81	0.351	2.76e-07	-0.875	2.4	mid	V3-R	right third ventricle	VS	V3 36%; V3 31%; DG-mo 8%	742	fTRE:3V_dorsal_center	410	point	point
+S074	blob	50	0	0	124	214	192	106	0.999	63.1	7.09	0.996	54	5.31	0.987	-2.6	-2.47	1.98	L	alv-L	left alveus	fiber tracts	CA3 40%; LGd-sh 30%; alv 13%; bsc 10%	3.47e+03	generated:Htip-lower-L	712	weak	weak
+S075	blob	200	0	0	172	502	162	574	0.999	309	79.8		140	31.4		-1.4	4.73	1.23	L	MOB-L	left Main olfactory bulb	OLF	MOB 100%; OLF 0%	1.43e+03	fTRE:LV_anteromedial	3.6e+03	weak	weak
+S076	blob	300	0	0	174	492	122	806	0.999	320	115		106	41.8		-1.35	4.48	0.225	L	MOB-L	left Main olfactory bulb	OLF	MOB 89%; onl 11%	1.2e+03	fTRE:LV_anteromedial	3.46e+03	weak	weak
+S077	corner	25	0	0	228	105	116	127	0.999	27.5	6.57	0.919	12.3	5.55	0.458	2.76e-07	-5.2	0.075	mid	P-R	right Pons	P	RPO 18%; RPO 18%; NI 17%; NI 14%	2.44e+03	generated:P09	492	good	point
+S078	blob	200	0	0	168	494	126	640	0.999	319	75.3		127	35.4		-1.5	4.53	0.325	L	onl-L	left olfactory nerve layer of main olfactory bulb	fiber tracts	onl 55%; MOB 45%	1.23e+03	fTRE:LV_anteromedial	3.52e+03	weak	weak
+S079	corner	25	0	0	109	278	74	150	0.999	22.6	5.91	0	19.9	4.57	0.775	-2.97	-0.875	-0.975	L	BLAa-L	left Basolateral amygdalar nucleus, anterior part	CTXsp	BLAa 30%; IA 17%; CTXsp 14%; EPv 13%	3.34e+03	fTRE:thalamus_L_lateral	2.41e+03	point	point
+S080	corner	50	0	0	224	121	252	160	0.999	21	10.1	0	17.5	7.13	0.91	-0.1	-4.8	3.48	mid	MB-L	left Midbrain	MB	MB 39%; SCiw 25%; MB 10%	2.94e+03	generated:P06	1.52e+03	point	point
+S081	blob	100	0	0	306	156	102	269	0.998	264	50.8	0.978	45.4	15.9	0.775	1.95	-3.92	-0.275	R	ll-R	right lateral lemniscus	fiber tracts	NLL 41%; mcp 31%; ll 24%; P 2%	3.34e+03	generated:P18	1e+03	weak	good
+S082	corner	50	0	0	232	122	253	150	0.998	20.5	9.52	0	17.6	6.45	0.856	0.1	-4.77	3.5	mid	SCiw-R	right Superior colliculus, motor related, intermediate white layer	MB	MB 34%; SCiw 28%; SCig 10%	2.98e+03	generated:P06	1.53e+03	point	point
+S083	corner	50	0	0	226	403	83.5	125	0.998	29.5	6.3	0.536	21.6	6.97	0.678	-0.05	2.25	-0.725	mid	TTv-L	left Taenia tecta, ventral part	OLF	TTv 54%; TTv 29%; AON 6%	25	fTRE:LV_anteromedial	2.25e+03	good	point
+S084	corner	25	0	0	339	86.5	94	125	0.998	34.3	4.36	0.937	19.3	3.78	0	2.78	-5.67	-0.475	R	DCO-R	right Dorsal cochlear nucleus	MY	VCO 39%; DCO 29%; chpl 17%; V4r 12%	2.39e+03	generated:P24	1.04e+03	good	point
+S085	corner	25	0	0	197	93	158	135	0.998	27.5	4.05	0.94	16.9	6.61	0.71	-0.775	-5.5	1.13	L	V4-L	left fourth ventricle	VS	CENT2 23%; P 21%; V4 20%; PB 13%	1.6e+03	generated:P21	463	good	point
+S086	blob	200	0	0	284	502	158	574	0.998	319	81.1		151	34.4		1.4	4.73	1.13	R	MOB-R	right Main olfactory bulb	OLF	MOB 100%; OLF 0%	1.45e+03	fTRE:RV_anteromedial	3.65e+03	weak	weak
+S087	blob	200	0	0	350	110	114	447	0.998	154	108	0.619	96.2	39.4	0.94	3.05	-5.07	0.025	R	FL-R	right Flocculus	CB	FL 87%; arb 13%	2.45e+03	generated:P20	626	weak	weak
+S088	blob	200	0	0	288	502	164	424	0.998	314	78.1		144	30.1		1.5	4.73	1.28	R	MOB-R	right Main olfactory bulb	OLF	MOB 94%; onl 5%; OLF 1%	1.4e+03	fTRE:RV_anteromedial	3.67e+03	weak	weak
+S089	corner	200	0	0	97.5	87.5	154	574	0.998	154	94.4	0.446	98.9	42.7	0.628	-3.25	-5.62	1.03	L	PFL-L	left Paraflocculus	CB	PFL 57%; arb 28%; COPY 11%; PRM 3%	1.66e+03	fTRE:cerebellum_L_lateral	452	weak	weak
+S090	blob	200	0	0	106	110	114	447	0.998	155	107	0.586	93.8	38.7	0.94	-3.05	-5.07	0.025	L	FL-L	left Flocculus	CB	FL 86%; arb 14%	2.44e+03	generated:P19	626	weak	weak
+S091	corner	25	0	0	347	277	72	173	0.998	23.4	6.86	0.86	11.2	4.75	-0.248	2.98	-0.9	-1.03	R	CTXsp-R	right Cortical subplate	CTXsp	BLAa 27%; IA 26%; EPv 19%; CTXsp 13%	3.42e+03	fTRE:thalamus_R_lateral	2.43e+03	point	point
+S092	blob	100	0	0	248	274	188	283	0.998	61.1	34.6	0.585	64.1	19.9	0.406	0.5	-0.975	1.88	R	sm-R	right stria medullaris	fiber tracts	sm 58%; LH 24%; MH 11%	1.25e+03	generated:P12	415	weak	weak
+S093	blob	300	0	0	112	81.5	228	316	0.998	238	68.7		173	40.3		-2.9	-5.77	2.88	L	ANcr1-L	left Crus 1	CB	ANcr1 68%; SIM 32%	1.79e+03	generated:P27	1.69e+03	weak	weak
+S094	blob	300	0	0	106	81.5	222	721	0.997	222	68.8		154	39.7		-3.05	-5.77	2.73	L	ANcr1-L	left Crus 1	CB	ANcr1 91%; SIM 9%; arb 0%	1.77e+03	fTRE:cerebellum_L_lateral	1.58e+03	weak	weak
+S095	blob	100	0	0	316	368	59.5	320	0.997	183	20.7	0.823	194	20.4	0.788	2.2	1.38	-1.33	R	OT-R	right Olfactory tubercle	STR	OT 82%; PIR 7%; lot 4%	1.62e+03	generated:P02	2.89e+03	weak	weak
+S096	blob	100	0	0	216	416	138	158	0.997	111	40.2	0.59	76	14.3	0.883	-0.3	2.58	0.625	L	OLF-L	left Olfactory areas	OLF	OLF 43%; MOB 21%; TTd 16%; ORBvl1 13%	43.3	fTRE:LV_anteromedial	1.55e+03	weak	weak
+S097	blob	100	0	0	146	154	106	287	0.997	258	50.3	0.989	57.2	13.9	0.889	-2.05	-3.97	-0.175	L	ll-L	left lateral lemniscus	fiber tracts	NLL 35%; mcp 32%; ll 24%	3.22e+03	generated:P19	917	weak	weak
+S098	blob	200	0	0	286	492	122	574	0.997	285	75.7		124	35		1.45	4.48	0.225	R	MOB-R	right Main olfactory bulb	OLF	MOB 57%; onl 43%	1.18e+03	fTRE:RV_anteromedial	3.57e+03	weak	weak
+S099	blob	100	0	0	154	382	66.5	141	0.997	237	20.4	0.981	135	18.2	0.942	-1.85	1.73	-1.18	L	OT-L	left Olfactory tubercle	STR	OT 74%; PIR 9%; lot 6%	1.3e+03	fTRE:LV_anteromedial	2.6e+03	weak	weak
+S100	corner	200	0	0	358	87.5	154	574	0.997	152	95.1	0.432	99.1	43.6	0.635	3.25	-5.62	1.03	R	PFL-R	right Paraflocculus	CB	PFL 59%; arb 27%; COPY 9%; PRM 3%	1.68e+03	fTRE:cerebellum_R_lateral	467	weak	weak
+S101	blob	300	0	0	118	81.5	232	100	0.997	262	67		191	39.2		-2.75	-5.77	2.98	L	SIM-L	left Simple lobule	CB	SIM 66%; ANcr1 34%	1.79e+03	generated:P27	1.73e+03	weak	weak
+S102	blob	100	0	0	206	274	188	283	0.997	60.8	34.3	0.612	68.2	19.8	0.917	-0.55	-0.975	1.88	L	sm-L	left stria medullaris	fiber tracts	sm 60%; LH 19%; MH 6%; AD 6%	1.25e+03	generated:P11	370	weak	weak
+S103	blob	300	0	0	344	81.5	228	316	0.997	237	68.2		161	39.7		2.9	-5.77	2.88	R	ANcr1-R	right Crus 1	CB	ANcr1 72%; SIM 28%	1.81e+03	fTRE:cerebellum_R_lateral	1.53e+03	weak	weak
+S104	blob	300	0	0	338	81.5	232	100	0.997	262	67		188	39.1		2.75	-5.77	2.98	R	SIM-R	right Simple lobule	CB	SIM 63%; ANcr1 37%	1.81e+03	fTRE:cerebellum_R_lateral	1.68e+03	weak	weak
+S105	corner	50	0	0	224	97	254	144	0.997	26.1	11.5	0.938	17.6	8.16	0.813	-0.1	-5.4	3.53	mid	MB-L	left Midbrain	MB	MB 35%; ICd 26%; CUL4, 5 15%; MB 12%	2.55e+03	fTRE:CA_lumen_center	1.7e+03	good	point
+S106	blob	100	0	0	298	160	99.5	218	0.997	181	46.2	0.97	61.2	19.8	0.597	1.75	-3.82	-0.325	R	NLL-R	right Nucleus of the lateral lemniscus	P	NLL 74%; ll 25%; MB 1%	3.46e+03	generated:P18	807	weak	weak
+S107	blob	200	0	0	362	95.5	174	412	0.997	158	79.2	0.742	120	39.7	0.898	3.35	-5.42	1.53	R	ANcr1-R	right Crus 1	CB	ANcr1 92%; SIM 6%; arb 2%	1.81e+03	fTRE:cerebellum_R_lateral	263	weak	weak
+S108	corner	100	0	0	332	122	134	320	0.996	60.4	34.4	0.859	43.3	10.5	0.361	2.6	-4.77	0.525	R	mcp-R	right middle cerebellar peduncle	fiber tracts	mcp 55%; CB 18%; FL 8%	2.26e+03	generated:P20	772	weak	good
+S109	corner	200	0	0	89.5	87.5	184	583	0.996	142	75.7	0.707	94.4	39.3	0.882	-3.45	-5.62	1.78	L	ANcr1-L	left Crus 1	CB	ANcr1 93%; arb 7%	1.73e+03	fTRE:cerebellum_L_lateral	606	weak	weak
+S110	corner	50	0	0	232	96	254	144	0.996	26	10.9	0.927	20.1	8.78	0.803	0.1	-5.42	3.53	mid	MB-R	right Midbrain	MB	MB 33%; ICd 27%; CUL4, 5 21%; MB 7%	2.53e+03	fTRE:CA_lumen_center	1.7e+03	good	point
+S111	corner	100	0	0	128	120	148	150	0.996	60.7	26.1	0.809	42	10.7	0.899	-2.5	-4.82	0.875	L	CUL4, 5-L	left Lobules IV-V	CB	CUL4, 5 89%; arb 8%; CB 1%	2.05e+03	generated:P23	895	weak	good
+S112	blob	200	0	0	97.5	104	136	583	0.996	164	97.7	0.689	102	37.8	0.879	-3.25	-5.22	0.575	L	PFL-L	left Paraflocculus	CB	PFL 73%; arb 24%; FL 2%	2.12e+03	fTRE:cerebellum_L_lateral	721	weak	weak
+S113	corner	200	0	0	370	87.5	184	583	0.996	146	74.3	0.764	93.2	36	0.845	3.55	-5.62	1.78	R	ANcr1-R	right Crus 1	CB	ANcr1 95%; arb 5%	1.83e+03	fTRE:cerebellum_R_lateral	345	weak	weak
+S114	corner	100	0	0	122	122	134	320	0.996	60.5	34	0.872	45.3	10.4	0.345	-2.65	-4.77	0.525	L	mcp-L	left middle cerebellar peduncle	fiber tracts	mcp 45%; CB 17%; FL 17%	2.27e+03	generated:P19	767	weak	good
+S115	blob	200	0	0	93.5	95.5	174	412	0.996	159	79.1	0.741	117	39.9	0.896	-3.35	-5.42	1.53	L	ANcr1-L	left Crus 1	CB	ANcr1 91%; SIM 8%; arb 2%	1.79e+03	fTRE:cerebellum_L_lateral	299	weak	weak
+S116	blob	100	0	0	264	340	192	346	0.996	224	25.1	0.993	206	18.7	0.959	0.9	0.675	1.98	R	VL-R	right lateral ventricle	VS	CP 41%; VL 35%; ccg 12%; SEZ 8%	844	fTRE:striatum_R_dorsomedial	309	weak	weak
+S117	blob	50	0	0	234	178	259	75	0.996	66.9	5.54	0	36.2	3.28	0.935	0.15	-3.37	3.65	R	SCsg-R	right Superior colliculus, superficial gray layer	MB	SCsg 50%; SCzo 18%; SCop 2%	3.28e+03	generated:P16	1.08e+03	weak	good
+S118	corner	25	0	0	276	171	78.5	135	0.996	11.3	5.17	0.711	19.1	6.84	0.602	1.2	-3.55	-0.875	R	PG-R	right Pontine gray	P	PG 51%; P 25%; TRN 9%	4.03e+03	generated:P18	99.5	point	point
+S119	blob	100	0	0	270	110	268	150	0.996	94.5	19.3	0	50.3	9.09	0.959	1.05	-5.07	3.88	R	ICe-R	right Inferior colliculus, external nucleus	MB	ICe 49%; ICc 21%; ICd 19%	2.79e+03	fTRE:CA_lumen_center	2.2e+03	weak	weak
+S120	blob	100	0	0	240	208	248	187	0.995	52	23.1	0.291	77.1	21.4	0.853	0.3	-2.62	3.38	R	RSPv2/3-R	right Retrosplenial area, ventral part, layer 2/3	Isocortex	RSPv5 42%; RSPv2/3 38%; RSPv1 19%; RSPv6a 0%	2.51e+03	generated:P16	392	weak	weak
+S121	blob	100	0	0	260	354	178	346	0.995	149	26.2	0.985	147	19.6	0.937	0.8	1.03	1.63	R	VL-R	right lateral ventricle	VS	CP 42%; VL 24%; ccg 17%; SEZ 13%	763	fTRE:RV_anteromedial	394	weak	weak
+S122	blob	300	0	0	286	486	120	640	0.995	324	112		112	40.1		1.45	4.33	0.175	R	MOB-R	right Main olfactory bulb	OLF	MOB 81%; onl 19%	1.04e+03	fTRE:RV_anteromedial	3.44e+03	weak	weak
+S123	blob	50	0	0	319	210	201	25	0.995	48.6	6.62	0.941	45.3	5.53	0.951	2.28	-2.57	2.2	R	bsc-R	right brachium of the superior colliculus	fiber tracts	LGd-sh 30%; DG-mo 18%; CA3 15%; fiber tracts 13%	3.3e+03	generated:Htip-lower-R	562	good	good
+S124	blob	200	0	0	176	258	226	458	0.994	220	81	0.765	272	76.6	0.847	-1.3	-1.37	2.83	L	DG-mo-L	left Dentate gyrus, molecular layer	HPF	DG-mo 55%; CA3 26%; DG-sg 8%; CA2 6%	1.68e+03	fTRE:LH_rostral_tip	690	weak	weak
+S125	blob	200	0	0	186	258	226	600	0.994	177	83.6	0.638	252	76.7	0.877	-1.05	-1.37	2.83	L	DG-mo-L	left Dentate gyrus, molecular layer	HPF	DG-mo 72%; DG-sg 14%; CA1 10%; CA3 3%	1.51e+03	fTRE:LH_rostral_tip	508	weak	weak
+S126	blob	300	0	0	134	146	272	728	0.994	306	69		220	43.9		-2.35	-4.17	3.98	L	VISp4-L	left Primary visual area, layer 4	Isocortex	VISp5 46%; VISp4 39%; VISp2/3 15%	3.45e+03	fTRE:visualcortex_L_lateral	2.15e+03	weak	weak
+S127	blob	300	0	0	140	148	276	592	0.994	302	70.4		217	44.6		-2.2	-4.12	4.08	L	VISp4-L	left Primary visual area, layer 4	Isocortex	VISp5 44%; VISp4 40%; VISp2/3 15%	3.53e+03	fTRE:LH_dorsal_apex	2.2e+03	weak	weak
+S128	blob	50	0	0	364	227	187	90.1	0.994	151	5.19	0.995	59.8	4.57	0.967	3.4	-2.15	1.85	R	CA3-R	right Field CA3	HPF	CA3 60%; VL 24%; alv 12%; CP 4%	3.98e+03	fTRE:striatum_R_ventrolateral	574	weak	weak
+S129	blob	100	0	0	270	328	204	320	0.994	171	28.4	0.973	147	18.9	0.848	1.05	0.375	2.28	R	VL-R	right lateral ventricle	VS	CP 40%; VL 38%; SEZ 11%; ccb 11%	980	fTRE:striatum_R_dorsomedial	405	weak	weak
+S130	blob	50	0	0	80	223	155	112	0.994	80.9	5.9	0.975	33	5.84	0.964	-3.7	-2.25	1.05	L	CP-L	left Caudoputamen	STR	CP 51%; CA3 22%; VL 9%; or 9%	4.49e+03	fTRE:thalamus_L_lateral	865	weak	good
+S131	blob	200	0	0	210	448	85.5	412	0.994	351	89.7	0.508	148	41.2	0.68	-0.45	3.38	-0.675	L	MOB-L	left Main olfactory bulb	OLF	MOB 98%; onl 2%	631	fTRE:LV_anteromedial	2.85e+03	weak	weak
+S132	blob	50	0	0	114	85	98.5	127	0.993	57.6	8.86	0.982	15.9	5.43	0.65	-2.85	-5.7	-0.375	L	V4r-L	left lateral recess	VS	chpl 40%; DCO 37%; V4r 17%; VCO 6%	2.3e+03	generated:P23	954	weak	point
+S133	corner	100	0	0	228	118	214	229	0.993	53.9	28	0.949	44.3	15.8	0.781	2.76e-07	-4.87	2.53	mid	AQ-R	right cerebral aqueduct	VS	AQ 43%; AQ 36%; PAG 11%; PAG 9%	2.41e+03	fTRE:CA_lumen_center	583	weak	good
+S134	blob	50	0	0	79	220	140	75	0.993	75.5	5.79	0.987	34.6	6.41	0.832	-3.72	-2.32	0.675	L	VL-L	left lateral ventricle	VS	VL 27%; CP 26%; CA3 17%; alv 9%	4.69e+03	fTRE:thalamus_L_lateral	998	weak	good
+S135	blob	200	0	0	286	254	226	490	0.993	275	83.5	0.784	266	76.7	0.421	1.45	-1.47	2.83	R	DG-mo-R	right Dentate gyrus, molecular layer	HPF	DG-mo 55%; CA3 27%; DG-sg 10%; CA2 4%	1.9e+03	generated:Hcrest-R	894	weak	weak
+S136	corner	50	0	0	224	129	261	160	0.993	21	10.3	0	12.7	4.67	0.686	-0.1	-4.6	3.7	mid	SCsg-L	left Superior colliculus, superficial gray layer	MB	SCsg 28%; SCop 21%; SCzo 15%	3.24e+03	generated:P06	1.63e+03	point	point
+S137	blob	200	0	0	102	138	234	693	0.993	345	71.1	0.686	347	44.2	0.845	-3.15	-4.37	3.03	L	VISp6a-L	left Primary visual area, layer 6a	Isocortex	VISpl6a 30%; VISp5 26%; VISpl5 21%; VISp6a 20%	2.95e+03	fTRE:visualcortex_L_lateral	1.42e+03	weak	weak
+S138	blob	50	0	0	311	152	116	144	0.992	120	9.75	0.996	24.5	3.66	0.876	2.08	-4.02	0.075	R	NLL-R	right Nucleus of the lateral lemniscus	P	NLL 55%; ll 29%; mcp 1%	3.07e+03	generated:P20	914	weak	point
+S139	blob	100	0	0	174	22.5	126	229	0.992	118	45.4		50	14.5		-1.35	-7.27	0.325	L	ECU-L	left External cuneate nucleus	MY	ECU 78%; MY 14%; sptV 0%	1.12e+03	generated:P25	1.29e+03	weak	good
+S140	blob	100	0	0	280	21.5	126	187	0.992	118	43.8		47.7	12.9		1.3	-7.27	0.325	R	ECU-R	right External cuneate nucleus	MY	ECU 84%; MY 9%; UVU 0%	1.12e+03	generated:P26	1.3e+03	weak	good
+S141	blob	100	0	0	232	284	92.5	224	0.992	138	35.3	0.786	96.9	56.6	0.582	0.1	-0.725	-0.525	mid	PVH-R	right Paraventricular hypothalamic nucleus	HY	PVH 80%; PVH 7%; V3 6%; V3 5%	2.2e+03	generated:P02	918	weak	weak
+S142	blob	50	0	0	337	128	96	115	0.992	47	11.2	0.95	30.9	2.96	0.949	2.73	-4.62	-0.425	R	VCO-R	right Ventral cochlear nucleus	MY	VCO 50%; MY 17%; CB 9%	2.96e+03	generated:P20	202	good	good
+S143	blob	50	0	0	145	152	117	144	0.991	123	9.61	0.996	29.1	3.64	0.882	-2.07	-4.02	0.1	L	NLL-L	left Nucleus of the lateral lemniscus	P	NLL 60%; ll 27%; mcp 0%	3.04e+03	generated:P19	922	weak	good
+S144	blob	100	0	0	228	97.5	148	187	0.991	88.1	27	0.819	117	23.6	0.85	2.76e-07	-5.37	0.875	mid	V4-R	right fourth ventricle	VS	PCG 30%; PCG 26%; V4 20%; V4 17%	1.9e+03	generated:P09	660	weak	weak
+S145	blob	50	0	0	325	241	198	86.6	0.991	46.9	6.86	0.869	40.5	6.48	0.864	2.43	-1.8	2.13	R	LGd-co-R	right Dorsal part of the lateral geniculate complex, core	TH	LGd-co 49%; LGd-sh 16%; fi 6%	2.93e+03	generated:Htip-lower-R	621	good	good
+S146	blob	50	0	0	335	202	154	127	0.991	54.7	7.04	0.986	34.2	4.91	0.909	2.68	-2.77	1.03	R	LGv-R	right Ventral part of the lateral geniculate complex	TH	LGv 43%; CA3 19%; fiber tracts 17%; alv 9%	4.01e+03	fTRE:thalamus_R_lateral	716	weak	good
+S147	blob	100	0	0	222	284	92.5	224	0.99	137	35.4	0.796	98.7	54	0.623	-0.15	-0.725	-0.525	mid	PVH-L	left Paraventricular hypothalamic nucleus	HY	PVH 82%; HY 6%; V3 5%; V3 4%	2.2e+03	generated:P02	918	weak	weak
+S148	corner	50	0	0	124	236	192	90.1	0.99	34.8	7.25	0.979	19.8	7.44	0.901	-2.6	-1.92	1.98	L	LGd-sh-L	left Dorsal part of the lateral geniculate complex, shell	TH	LGd-co 32%; LGd-sh 19%; fiber tracts 18%	3.14e+03	generated:Htip-lower-L	712	good	point
+S149	corner	100	0	0	246	280	186	255	0.989	68	30.1	0.504	53.4	19.4	0.732	0.45	-0.825	1.83	R	sm-R	right stria medullaris	fiber tracts	sm 48%; MH 19%; V3 16%; LH 10%	1.18e+03	generated:P12	432	weak	weak
+S150	blob	200	0	0	250	186	282	566	0.989	188	75.9		116	54.9		0.55	-3.17	4.23	R	RSPv5-R	right Retrosplenial area, ventral part, layer 5	Isocortex	RSPv5 92%; RSPv6a 5%; RSPd5 3%; RSPd6a 1%	3.36e+03	generated:P16	1.13e+03	weak	weak
+S151	blob	50	0	0	228	316	132	106	0.988	37	13.7	0.39	26.8	7.09	0.869	2.76e-07	0.075	0.475	mid	MEPO-R	right Median preoptic nucleus	HY	MEPO 13%; SF 12%; MEPO 11%; SF 10%	1.11e+03	generated:P02	526	good	good
+S152	blob	200	0	0	354	138	234	693	0.988	344	71.6	0.676	349	43.6	0.905	3.15	-4.37	3.03	R	VISp5-R	right Primary visual area, layer 5	Isocortex	VISpl6a 28%; VISp5 27%; VISpl5 23%; VISp6a 18%	2.95e+03	fTRE:visualcortex_R_lateral	1.4e+03	weak	weak
+S153	blob	200	0	0	208	186	282	574	0.988	170	74.7		111	56.3		-0.5	-3.17	4.23	L	RSPv5-L	left Retrosplenial area, ventral part, layer 5	Isocortex	RSPv5 95%; RSPv2/3 4%; RSPd5 0%	3.33e+03	generated:P15	1.12e+03	weak	weak
+S154	blob	50	0	0	93	280	96	150	0.987	110	8.68	0.989	44.5	9.99	0.72	-3.37	-0.825	-0.425	L	ec-L	left external capsule	fiber tracts	EPd 39%; ec 15%; CP 14%; STR 13%	3.25e+03	fTRE:thalamus_L_lateral	2.06e+03	weak	good
+S155	corner	50	0	0	214	309	139	160	0.987	30.8	11.2	0	19.1	6.76	0.819	-0.35	-0.1	0.65	L	STR-L	left Striatum	STR	fx 31%; TRS 19%; PT 13%; STR 7%	1.3e+03	generated:P02	786	good	point
+S156	blob	50	0	0	350	296	84.5	93.5	0.987	59.9	9.73	0.981	51.2	6.93	0.935	3.05	-0.425	-0.725	R	IA-R	right Intercalated amygdalar nucleus	STR	EPv 35%; CP 21%; ec 20%; IA 10%	2.89e+03	fTRE:thalamus_R_lateral	2.47e+03	weak	weak
+S157	blob	200	0	0	51.5	314	146	224	0.987	396	51		232	42.4		-4.4	0.025	0.825	L	SSs2/3-L	left Supplemental somatosensory area, layer 2/3	Isocortex	SSs2/3 40%; SSs4 26%; VISC2/3 15%; VISC4 12%	3.05e+03	fTRE:striatum_L_ventrolateral	1.97e+03	weak	weak
+S158	blob	50	0	0	103	290	86	112	0.987	54	8.69	0.975	37.7	6.85	0.917	-3.12	-0.575	-0.675	L	ec-L	left external capsule	fiber tracts	EPv 26%; ec 23%; CP 23%; IA 9%	3e+03	fTRE:thalamus_L_lateral	2.36e+03	weak	good
+S159	blob	50	0	0	209	97	150	160	0.986	51.2	10.9	0.94	47.7	7	0.988	-0.475	-5.4	0.925	L	PCG-L	left Pontine central gray	P	PCG 79%; V4 19%; CENT2 1%; LING 1%	1.76e+03	generated:P21	764	weak	good
+S160	corner	50	0	0	172	169	80	150	0.986	31.3	17.4	0	17.8	9.27	0.849	-1.4	-3.6	-0.825	L	ll-L	left lateral lemniscus	fiber tracts	ll 27%; P 19%; mcp 19%; PG 14%	3.91e+03	generated:P17	181	good	point
+S161	corner	50	0	0	268	303	147	150	0.986	36.3	9.95	0.74	25.5	9.09	0.584	1	-0.25	0.85	R	BST-R	right Bed nuclei of the stria terminalis	PAL	BST 56%; st 10%; VL 10%; AV 5%	1.72e+03	generated:P12	1.19e+03	good	good
+S162	corner	100	0	0	246	214	236	166	0.986	47.8	28.5	0.783	46	25.7	0.541	0.45	-2.47	3.08	R	SUB-R	right Subiculum	HPF	SUB 63%; RSPv2/3 8%; RSPv1 6%; RSPv5 6%	2.33e+03	generated:P16	580	good	good
+S163	corner	25	0	0	211	209	85.5	75	0.985	14.9	4.84	0.753	18.6	6.6	0.784	-0.425	-2.6	-0.675	L	Mml-L	left Medial mammillary nucleus, lateral part	other	SUM 41%; Mml 27%; pm 14%; Mmm 9%	4.02e+03	generated:P04	901	point	point
+S164	blob	50	0	0	203	97	156	173	0.985	53.5	8.17	0.981	34.3	8.15	0.982	-0.625	-5.4	1.08	L	PCG-L	left Pontine central gray	P	PCG 53%; V4 21%; CENT2 15%; P 6%	1.7e+03	generated:P21	560	weak	good
+S165	blob	200	0	0	250	350	178	200	0.985	274	94.6	0.472	315	86.1	0.722	0.55	0.925	1.63	R	VL-R	right lateral ventricle	VS	VL 46%; ccg 39%; SEZ 10%; STR 5%	554	fTRE:RV_anteromedial	441	weak	weak
+S166	corner	50	0	0	193	365	166	112	0.984	39	7.3	0.981	26.5	8.18	0.875	-0.875	1.3	1.33	L	CP-L	left Caudoputamen	STR	CP 65%; fa 24%; SEZ 7%; VL 4%	825	fTRE:LV_anteromedial	262	good	good
+S167	corner	50	0	0	188	304	146	144	0.984	35.7	11.1	-0.141	26.4	8.9	0.573	-1	-0.225	0.825	L	BST-L	left Bed nuclei of the stria terminalis	PAL	BST 61%; VL 11%; st 9%	1.7e+03	generated:P11	1.23e+03	good	good
+S168	blob	50	0	0	104	280	81.5	146	0.984	36.4	8.73	0	32.2	9.23	0.944	-3.1	-0.825	-0.775	L	BLAa-L	left Basolateral amygdalar nucleus, anterior part	CTXsp	BLAa 47%; ec 14%; EPv 13%; amc 6%	3.26e+03	fTRE:thalamus_L_lateral	2.28e+03	good	good
+S169	blob	50	0	0	255	97.5	157	135	0.982	56	8.93	0.968	28.1	10.3	0.824	0.675	-5.37	1.1	R	PCG-R	right Pontine central gray	P	PCG 47%; V4 16%; P 14%; CENT2 10%	1.72e+03	generated:P22	478	weak	good
+S170	corner	25	0	0	350	283	81.5	115	0.982	26.6	4.19	0.791	26.8	3.92	0.461	3.05	-0.75	-0.775	R	BLAa-R	right Basolateral amygdalar nucleus, anterior part	CTXsp	BLAa 28%; ec 20%; EPv 12%; STR 12%	3.21e+03	fTRE:thalamus_R_lateral	2.31e+03	good	good
+S171	blob	50	0	0	294	154	77	146	0.982	90.8	10.8	0.989	25	9.12	0.618	1.65	-3.97	-0.9	R	NLL-R	right Nucleus of the lateral lemniscus	P	NLL 54%; moV 14%; mcp 14%; P 11%	3.69e+03	generated:P18	535	weak	good
