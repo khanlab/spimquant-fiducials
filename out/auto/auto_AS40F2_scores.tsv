@@ -1,0 +1,20 @@
+rater	session	landmark	group	name	pia_depth_um	pia_atlas_um	pia_err_um	L4_depth_um	L4_atlas_um	L4_err_um
+auto	1	Q01-L	probe	layer probe 1 (MOs, L)	353.82	450.00	-96.18			
+auto	1	Q02-L	probe	layer probe 2 (ENTm, L)	223.73	12.50	211.23			
+auto	1	Q03-L	probe	layer probe 3 (RSPagl, L)	263.81	275.00	-11.19			
+auto	1	Q04-L	probe	layer probe 4 (AIv, L)	350.21	25.00	325.21			
+auto	1	Q05-L	probe	layer probe 5 (AUDd, L)	543.49	512.50	30.99	143.60	37.50	106.10
+auto	1	Q06-L	probe	layer probe 6 (SSp-ll, L)	560.49	562.50	-2.01	83.88	37.50	46.38
+auto	1	Q07-L	probe	layer probe 7 (VISpl, L)	364.36	262.50	101.86			
+auto	1	Q08-L	probe	layer probe 8 (AId, L)	561.75	375.00	186.75			
+auto	1	Q09-L	probe	layer probe 9 (SSp-m, L)	554.10	562.50	-8.40	94.12	75.00	19.12
+auto	1	Q10-L	probe	layer probe 10 (AIp, L)	274.37	425.00	-150.63			
+auto	1	Q11-R	probe	layer probe 11 (VISp, R)	390.66	487.50	-96.84			
+auto	1	Q12-R	probe	layer probe 12 (FRP, R)	174.57	425.00	-250.43			
+auto	1	Q13-R	probe	layer probe 13 (AIp, R)	107.31	12.50	94.81			
+auto	1	Q14-R	probe	layer probe 14 (MOs, R)	357.78	325.00	32.78			
+auto	1	Q15-R	probe	layer probe 15 (ENTm, R)	413.31	12.50	400.81	-132.04		
+auto	1	Q16-R	probe	layer probe 16 (SSp-n, R)	435.50	600.00	-164.50	-169.94	75.00	-244.94
+auto	1	Q17-R	probe	layer probe 17 (TEa, R)	66.86	412.50	-345.64	-770.71	62.50	-833.21
+auto	1	Q18-R	probe	layer probe 18 (MOp, R)	277.56	462.50	-184.94			
+auto	1	Q19-R	probe	layer probe 19 (RSPd, R)	369.46	262.50	106.96			
