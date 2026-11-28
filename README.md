@@ -78,3 +78,26 @@ Full-res YoPro crops from a registered SPIMquant subject (test_mind_4x, AS40F2,
 - `out/cyto_AS40F2_bfd_tangential.png`: the same, 16 um slabs with label overlay
 
 The level-5 NIfTI voxel order matches the .ims array order exactly (r = 1.0), and channel 2 is YoPro.
+
+## Placement protocol and scoring (with mind-spim-qc `landmarks.html`)
+1. `make_protocol.py`: template-defined landmarks -> one subject's level-0 voxel grid
+   (JSON for the landmark page). Groups: `point3d` (AFIDs-style set), `barrel`
+   (flat view along the layer 4 normal), `hippo` and `border` (locked coronal planes),
+   `probe` (pia / L4 / WM clicks in a plane containing the cortical normal).
+   Initial positions use an affine fitted to the warp (median 38 um from the
+   deformable mapping on AS40F2), so raters are not shown the registration under test.
+   `protocols/sub-AS40F2_acq-4x_protocol.json` is the test protocol (82 landmarks).
+2. Raters place landmarks in the browser and save a TSV.
+3. `score_placements.py`: maps placements to the template with the deformable warp
+   and scores each group (see the docstring); with repeated sessions or raters,
+   also reproducibility per landmark.
+
+Warp conventions (checked on AS40F2): `from-subject_to-<tpl>` lives on the template
+grid and maps template points to the subject; `from-<tpl>_to-subject` lives on the
+subject grid and maps subject points to the template. Both hold ITK (LPS)
+displacements. Round trip: 1.4 um median.
+
+`tests/perfect_rater.py` writes synthetic placements (the deformable mapping of each
+definition), which should score near zero:
+point3d 5 um (session 2 has 10 um noise), hippo 3 um, border 4 um from the atlas
+border, probe depths < 1 um.

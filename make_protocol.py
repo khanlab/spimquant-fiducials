@@ -101,14 +101,6 @@ class Mapping:
         return phys / np.linalg.norm(phys)
 
 
-def orthonormal_plane(normal, hint):
-    n = normal / np.linalg.norm(normal)
-    u = hint - np.dot(hint, n) * n
-    u /= np.linalg.norm(u)
-    v = np.cross(n, u)
-    return n, u, v
-
-
 def thumb(img, aff, mm, half_mm=1.0, px=110):
     import matplotlib
     matplotlib.use("Agg")
@@ -206,12 +198,26 @@ def main():
             lm.update(extra)
         lms.append(lm)
 
-    def plane_view(kind, n_tpl, hint_tpl, **kw):
-        n = mp.vec_tpl_to_phys(n_tpl)
-        hint = mp.vec_tpl_to_phys(hint_tpl)
-        n, u, v = orthonormal_plane(n, hint)
-        return dict(kind=kind, normal=[round(float(x), 5) for x in n],
-                    u=[round(float(x), 5) for x in u], v=[round(float(x), 5) for x in v], **kw)
+    def plane_view(kind, u_tpl, v_tpl, n_tpl=None, **kw):
+        """screen right u, screen up v in template RAS (right-handed); n = u x v
+        points towards the viewer unless given (then it must agree in sign).
+        Each vector is mapped separately: cross products in the image's own
+        frame would flip with left-handed orientations such as RAI."""
+        u_t = np.asarray(u_tpl, float)
+        u_t /= np.linalg.norm(u_t)
+        v_t = np.asarray(v_tpl, float)
+        v_t = v_t - np.dot(v_t, u_t) * u_t
+        v_t /= np.linalg.norm(v_t)
+        n_t = np.cross(u_t, v_t) if n_tpl is None else np.asarray(n_tpl, float)
+        u = mp.vec_tpl_to_phys(u_t)
+        v = mp.vec_tpl_to_phys(v_t)
+        v = v - np.dot(v, u) * u
+        v /= np.linalg.norm(v)
+        n = mp.vec_tpl_to_phys(n_t)
+        n = n - np.dot(n, u) * u - np.dot(n, v) * v
+        n /= np.linalg.norm(n)
+        r = lambda a: [round(float(x), 5) for x in a]
+        return dict(kind=kind, normal=r(n), u=r(u), v=r(v), **kw)
 
     # ---- layer depth field (template), for normals
     depth_lut = np.zeros(LMAX + 1, np.float32)
@@ -259,7 +265,10 @@ def main():
             c = pv[np.argmin(((pv - pv.mean(0)) ** 2).sum(1))]
             mm = v2mm(c)[0]
             n = cortical_normal(c.astype(float))
-            view = plane_view("oblique", n, E[1], slab_um=40, smooth_um=12,
+            v_t = E[2] - np.dot(E[2], n) * n
+            v_t /= np.linalg.norm(v_t)
+            u_t = np.cross(v_t, n)
+            view = plane_view("oblique", u_t, v_t, n_tpl=n, slab_um=40, smooth_um=12,
                               depth_range_um=[-300, 300], depth_um=0, locked=False)
             for b in BARRELS:
                 add(f"B{b}-{hemi}", f"barrel {b} {hemi}", "barrel", mm,
@@ -298,7 +307,7 @@ def main():
                     c12 = (c1[a1] + c2[a2]) / 2
                 else:
                     c12 = None
-                view = plane_view("plane", E[1], E[0] * side, locked=True)
+                view = plane_view("plane", E[0], E[2], locked=True)
                 defs = [
                     ("crest", crest, "Dentate gyrus crest: the apex where the upper "
                      "(suprapyramidal) and lower (infrapyramidal) blades of the granule "
@@ -338,7 +347,7 @@ def main():
                     continue
                 c = sl[np.argmin(((sl - sl.mean(0)) ** 2).sum(1))]
                 ymm = v2mm(c)[0][1]
-                view = plane_view("plane", E[1], E[0] * side, locked=True)
+                view = plane_view("plane", E[0], E[2], locked=True)
                 add(f"Bd{n_ + 1}-{hemi}", f"MOp/SSp border {n_ + 1} {hemi}", "border",
                     v2mm(c)[0],
                     "Medial end of layer 4 at the MOp/SSp border: follow the dense "
@@ -364,23 +373,19 @@ def main():
             chosen += [(hemi, s) for s in sel]
         for n_, (hemi, v) in enumerate(chosen):
             nrm = cortical_normal(v.astype(float))
-            hint = np.cross(nrm, E[1])
-            if np.linalg.norm(hint) < 0.3:
-                hint = np.cross(nrm, E[2])
-            # plane contains the normal: plane normal = hint x nrm ... we want the
-            # screen vertical = cortical normal (pia up), horizontal = tangent
-            tang = hint / np.linalg.norm(hint)
-            pn = np.cross(tang, nrm)
-            n_ph = mp.vec_tpl_to_phys(pn)
-            up = mp.vec_tpl_to_phys(nrm)
-            right = np.cross(up, n_ph)
-            right /= np.linalg.norm(right)
-            up = np.cross(n_ph, right)
+            # screen up = towards the pia; screen right = the tangent closest to a
+            # coronal plane, pointing right (or anterior if the normal is lateral)
+            tang = np.cross(E[1], nrm)
+            ref = E[0]
+            if np.linalg.norm(tang) < 0.3:
+                tang = np.cross(E[2], nrm)
+                ref = E[1]
+            tang /= np.linalg.norm(tang)
+            if np.dot(tang, ref) < 0:
+                tang = -tang
             lid = int(tlab[tuple(v)])
             area = area_of.get(lid, ("?", hemi))[0]
-            view = dict(kind="plane", normal=[round(float(x), 5) for x in n_ph],
-                        u=[round(float(x), 5) for x in right],
-                        v=[round(float(x), 5) for x in up], locked=True)
+            view = plane_view("plane", tang, nrm, locked=True)
             add(f"Q{n_ + 1:02d}-{hemi}", f"layer probe {n_ + 1} ({area}, {hemi})", "probe",
                 v2mm(v)[0],
                 f"Layer probe in {area}. The view is a locked plane with the pia towards "
