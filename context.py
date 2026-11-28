@@ -49,7 +49,8 @@ ijk = np.array([np.round(inv @ [r.x_mm, r.y_mm, r.z_mm, 1])[:3].astype(int)
                 for _, r in df.iterrows()])
 ids = df["fid_id"].astype(str).tolist() if "fid_id" in df else [str(i) for i in df.index]
 COL = {"named": "#ff3b30", "blob": "#34c759", "image": "#0a84ff", "junction": "#ffcc00",
-       "fTRE": "#ff9f0a", "generated": "#34c759"}
+       "fTRE": "#ff9f0a", "generated": "#34c759",
+       "strong": "#ff2d55", "nucleus-scale": "#00c7ff", "other": "#8e8e93"}
 cols = [COL.get(s, "white") for s in df.source]
 ext = dict(origin="lower", cmap="gray", vmin=0, vmax=1, interpolation="bilinear")
 
@@ -82,10 +83,12 @@ for name, g, idx in panels:
     ax.imshow(slab(drop, idx), **ext)
     for n, p in enumerate(ijk):
         on = abs(p[drop] - idx) * vox <= 0.25
-        ax.scatter(p[h], p[v], s=28 if on else 16, c=cols[n], edgecolors="k",
-                   linewidths=0.5, alpha=1 if on else 0.75, zorder=3)
-        ax.text(p[h] + 3, p[v] + 3, ids[n], color=cols[n], fontsize=6.5,
-                zorder=4, fontweight="bold")
+        minor = df.source.iloc[n] == "other"
+        ax.scatter(p[h], p[v], s=6 if minor else (28 if on else 16), c=cols[n], edgecolors="none" if minor else "k",
+                   linewidths=0.5, alpha=0.6 if minor else (1 if on else 0.8), zorder=2 if minor else 3)
+        if not minor:
+            ax.text(p[h] + 3, p[v] + 3, ids[n], color=cols[n], fontsize=6.5,
+                    zorder=4, fontweight="bold")
     ax.set_title(f"{name} (slice {idx * vox:.1f} mm; all points projected)",
                  color="w", fontsize=9)
     ax.axis("off")
@@ -96,8 +99,9 @@ ax.legend(handles=[Line2D([], [], marker="o", ls="", color=c, label=s)
           loc="lower right", fontsize=11, facecolor="black", labelcolor="w",
           title="source", title_fontproperties={"size": 11})
 ax.get_legend().get_title().set_color("w")
-tbl = "\n".join(f"{i:>3} {h:<3} {str(nm)[:38]}" for i, h, nm in
-                zip(ids, df.hemi, df.get("fid_name", df.get("desc", ""))))
+keep_tbl = (df.source != "other").to_numpy()
+tbl = "\n".join(f"{i:>4} {h:<3} {str(nm)[:40]}" for i, h, nm, k in
+                zip(ids, df.hemi, df.get("fid_name", df.get("desc", "")), keep_tbl) if k)
 ax.text(0.02, 0.98, tbl, color="w", family="monospace", fontsize=6.2,
         va="top", transform=ax.transAxes)
 fig.savefig(f"{a.out}_overview.png", dpi=130, facecolor="black", bbox_inches="tight")
