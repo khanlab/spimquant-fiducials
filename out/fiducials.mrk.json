@@ -1,0 +1,1042 @@
+{
+ "@schema": "https://raw.githubusercontent.com/slicer/slicer/master/Modules/Loadable/Markups/Resources/Schema/markups-schema-v1.0.3.json#",
+ "markups": [
+  {
+   "type": "Fiducial",
+   "coordinateSystem": "RAS",
+   "coordinateUnits": "mm",
+   "controlPoints": [
+    {
+     "id": "F000",
+     "label": "F000",
+     "description": "anterior commissure midline centroid",
+     "position": [
+      -0.024999724701046944,
+      0.05000030808150768,
+      -0.05000000633299351
+     ]
+    },
+    {
+     "id": "F001",
+     "label": "F001",
+     "description": "posterior commissure midline centroid",
+     "position": [
+      -0.024999724701046944,
+      -2.6499997321516275,
+      2.100000025704503
+     ]
+    },
+    {
+     "id": "F002",
+     "label": "F002",
+     "description": "cc midline genu (anterior extreme)",
+     "position": [
+      -0.024999724701046944,
+      1.175000324845314,
+      1.3500000145286322
+     ]
+    },
+    {
+     "id": "F003",
+     "label": "F003",
+     "description": "cc midline splenium (posterior extreme)",
+     "position": [
+      -0.024999724701046944,
+      -2.349999727681279,
+      3.3250000439584255
+     ]
+    },
+    {
+     "id": "F004",
+     "label": "F004",
+     "description": "cc midline body (dorsal extreme)",
+     "position": [
+      -0.024999724701046944,
+      -2.149999724701047,
+      3.550000047311187
+     ]
+    },
+    {
+     "id": "F005",
+     "label": "F005",
+     "description": "dorsal hippocampal commissure midline anterior extreme",
+     "position": [
+      -0.024999724701046944,
+      -0.8999997060745955,
+      2.850000036880374
+     ]
+    },
+    {
+     "id": "F006",
+     "label": "F006",
+     "description": "dorsal hippocampal commissure midline posterior extreme",
+     "position": [
+      -0.024999724701046944,
+      -2.274999726563692,
+      3.2000000420957804
+     ]
+    },
+    {
+     "id": "F007",
+     "label": "F007",
+     "description": "ventral hippocampal commissure midline centroid",
+     "position": [
+      -0.024999724701046944,
+      -0.52499970048666,
+      2.075000025331974
+     ]
+    },
+    {
+     "id": "F008",
+     "label": "F008",
+     "description": "optic chiasm midline centroid",
+     "position": [
+      -0.024999724701046944,
+      3.073364496231079e-07,
+      -1.8500000331550837
+     ]
+    },
+    {
+     "id": "F009",
+     "label": "F009",
+     "description": "medial habenula centroid L",
+     "position": [
+      -0.2499997280538082,
+      -1.5249997153878212,
+      2.125000026077032
+     ]
+    },
+    {
+     "id": "F010",
+     "label": "F010",
+     "description": "medial habenula centroid R",
+     "position": [
+      0.22500027902424335,
+      -1.5249997153878212,
+      2.125000026077032
+     ]
+    },
+    {
+     "id": "F011",
+     "label": "F011",
+     "description": "lateral habenula centroid L",
+     "position": [
+      -0.4749997314065695,
+      -1.6249997168779373,
+      1.9250000230967999
+     ]
+    },
+    {
+     "id": "F012",
+     "label": "F012",
+     "description": "lateral habenula centroid R",
+     "position": [
+      0.4500002823770046,
+      -1.6249997168779373,
+      1.9250000230967999
+     ]
+    },
+    {
+     "id": "F013",
+     "label": "F013",
+     "description": "interpeduncular nucleus centroid",
+     "position": [
+      2.7567148208618164e-07,
+      -3.2999997418373823,
+      -0.3000000100582838
+     ]
+    },
+    {
+     "id": "F014",
+     "label": "F014",
+     "description": "genu of facial nerve centroid L",
+     "position": [
+      -0.5999997332692146,
+      -5.474999774247408,
+      0.024999994784593582
+     ]
+    },
+    {
+     "id": "F015",
+     "label": "F015",
+     "description": "genu of facial nerve centroid R",
+     "position": [
+      0.5750002842396498,
+      -5.499999774619937,
+      0.024999994784593582
+     ]
+    },
+    {
+     "id": "F016",
+     "label": "F016",
+     "description": "suprachiasmatic nucleus centroid L",
+     "position": [
+      -0.17499972693622112,
+      -0.549999700859189,
+      -1.7000000309199095
+     ]
+    },
+    {
+     "id": "F017",
+     "label": "F017",
+     "description": "suprachiasmatic nucleus centroid R",
+     "position": [
+      0.15000027790665627,
+      -0.549999700859189,
+      -1.7000000309199095
+     ]
+    },
+    {
+     "id": "F018",
+     "label": "F018",
+     "description": "accessory olfactory bulb centroid L",
+     "position": [
+      -1.1499997414648533,
+      3.4250003583729267,
+      1.5000000167638063
+     ]
+    },
+    {
+     "id": "F019",
+     "label": "F019",
+     "description": "accessory olfactory bulb centroid R",
+     "position": [
+      1.1250002924352884,
+      3.4250003583729267,
+      1.5000000167638063
+     ]
+    },
+    {
+     "id": "F020",
+     "label": "F020",
+     "description": "anterior extreme of brain (olfactory bulb)",
+     "position": [
+      -1.3249997440725565,
+      5.325000386685133,
+      0.32499999925494194
+     ]
+    },
+    {
+     "id": "F021",
+     "label": "F021",
+     "description": "posterior extreme of brain (cerebellum)",
+     "position": [
+      -2.2499997578561306,
+      -7.799999808892608,
+      1.250000013038516
+     ]
+    },
+    {
+     "id": "F022",
+     "label": "F022",
+     "description": "dorsal extreme of brain",
+     "position": [
+      -1.2499997429549694,
+      -2.8249997347593307,
+      4.9750000685453415
+     ]
+    },
+    {
+     "id": "F023",
+     "label": "F023",
+     "description": "blob-P-PG-L-L",
+     "position": [
+      -1.2499997429549694,
+      -3.6249997466802597,
+      -0.8750000186264515
+     ]
+    },
+    {
+     "id": "F024",
+     "label": "F024",
+     "description": "image-P-PG-R-R",
+     "position": [
+      1.2500002942979336,
+      -3.6249997466802597,
+      -0.8750000186264515
+     ]
+    },
+    {
+     "id": "F025",
+     "label": "F025",
+     "description": "blob-OLF-OLF-L-L",
+     "position": [
+      -0.17499972693622112,
+      2.5250003449618816,
+      0.6250000037252903
+     ]
+    },
+    {
+     "id": "F026",
+     "label": "F026",
+     "description": "blob-OLF-OLF-R-R",
+     "position": [
+      0.1750002782791853,
+      2.5250003449618816,
+      0.6500000040978193
+     ]
+    },
+    {
+     "id": "F027",
+     "label": "F027",
+     "description": "blob-CB-UVU-R-R",
+     "position": [
+      1.0000002905726433,
+      -7.049999797716737,
+      1.4250000156462193
+     ]
+    },
+    {
+     "id": "F028",
+     "label": "F028",
+     "description": "blob-CB-UVU-L-L",
+     "position": [
+      -0.9999997392296791,
+      -7.049999797716737,
+      1.4250000156462193
+     ]
+    },
+    {
+     "id": "F029",
+     "label": "F029",
+     "description": "blob-CB-FN-L-L",
+     "position": [
+      -1.3499997444450855,
+      -6.549999790266156,
+      1.7250000201165676
+     ]
+    },
+    {
+     "id": "F030",
+     "label": "F030",
+     "description": "blob-CB-FN-R-R",
+     "position": [
+      1.3500002957880497,
+      -6.549999790266156,
+      1.7250000201165676
+     ]
+    },
+    {
+     "id": "F031",
+     "label": "F031",
+     "description": "blob-CB-DN-R-R",
+     "position": [
+      2.62500031478703,
+      -5.649999776855111,
+      0.5500000026077032
+     ]
+    },
+    {
+     "id": "F032",
+     "label": "F032",
+     "description": "blob-CB-DN-L-L",
+     "position": [
+      -2.624999763444066,
+      -5.649999776855111,
+      0.5500000026077032
+     ]
+    },
+    {
+     "id": "F033",
+     "label": "F033",
+     "description": "blob-MY-y-L-L",
+     "position": [
+      -1.9999997541308403,
+      -5.9749997816979885,
+      0.6750000044703484
+     ]
+    },
+    {
+     "id": "F034",
+     "label": "F034",
+     "description": "blob-MY-y-R-R",
+     "position": [
+      2.0000003054738045,
+      -5.9749997816979885,
+      0.6750000044703484
+     ]
+    },
+    {
+     "id": "F035",
+     "label": "F035",
+     "description": "blob-fiber tracts-sctv-L-L",
+     "position": [
+      -1.1499997414648533,
+      -5.299999771639705,
+      1.4750000163912773
+     ]
+    },
+    {
+     "id": "F036",
+     "label": "F036",
+     "description": "blob-fiber tracts-sctv-R-R",
+     "position": [
+      1.1500002928078175,
+      -5.299999771639705,
+      1.4750000163912773
+     ]
+    },
+    {
+     "id": "F037",
+     "label": "F037",
+     "description": "blob-VS-V4-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      -5.649999776855111,
+      0.2749999985098839
+     ]
+    },
+    {
+     "id": "F038",
+     "label": "F038",
+     "description": "blob-OLF-TTv-R-R",
+     "position": [
+      0.47500028274953365,
+      2.4750003442168236,
+      -1.1500000227242708
+     ]
+    },
+    {
+     "id": "F039",
+     "label": "F039",
+     "description": "blob-OLF-TTv-L-L",
+     "position": [
+      -0.4999997317790985,
+      2.4750003442168236,
+      -1.1500000227242708
+     ]
+    },
+    {
+     "id": "F040",
+     "label": "F040",
+     "description": "junction-OLF-OLF-R-R",
+     "position": [
+      1.7000003010034561,
+      3.1750003546476364,
+      1.0000000093132257
+     ]
+    },
+    {
+     "id": "F041",
+     "label": "F041",
+     "description": "image-OLF-OLF-L-L",
+     "position": [
+      -1.724999750033021,
+      3.1500003542751074,
+      1.0000000093132257
+     ]
+    },
+    {
+     "id": "F042",
+     "label": "F042",
+     "description": "blob-fiber tracts-arb-R-R",
+     "position": [
+      1.1500002928078175,
+      -5.749999778345227,
+      2.125000026077032
+     ]
+    },
+    {
+     "id": "F043",
+     "label": "F043",
+     "description": "blob-fiber tracts-arb-L-L",
+     "position": [
+      -1.1499997414648533,
+      -5.749999778345227,
+      2.150000026449561
+     ]
+    },
+    {
+     "id": "F044",
+     "label": "F044",
+     "description": "blob-fiber tracts-arb-R-R",
+     "position": [
+      2.7500003166496754,
+      -5.024999767541885,
+      0.14999999664723873
+     ]
+    },
+    {
+     "id": "F045",
+     "label": "F045",
+     "description": "blob-fiber tracts-arb-L-L",
+     "position": [
+      -2.749999765306711,
+      -5.049999767914414,
+      0.14999999664723873
+     ]
+    },
+    {
+     "id": "F046",
+     "label": "F046",
+     "description": "blob-VS-V3-R-R",
+     "position": [
+      0.5250002834945917,
+      -0.7499997038394213,
+      1.8750000223517418
+     ]
+    },
+    {
+     "id": "F047",
+     "label": "F047",
+     "description": "blob-VS-V3-L-L",
+     "position": [
+      -0.5249997321516275,
+      -0.7249997034668922,
+      1.8500000219792128
+     ]
+    },
+    {
+     "id": "F048",
+     "label": "F048",
+     "description": "blob-P-P-L-L",
+     "position": [
+      -2.1999997571110725,
+      -4.999999767169356,
+      0.6000000033527613
+     ]
+    },
+    {
+     "id": "F049",
+     "label": "F049",
+     "description": "blob-fiber tracts-arb-R-R",
+     "position": [
+      2.1750003080815077,
+      -5.049999767914414,
+      0.6250000037252903
+     ]
+    },
+    {
+     "id": "F050",
+     "label": "F050",
+     "description": "blob-MB-SCig-L-L",
+     "position": [
+      -1.9749997537583113,
+      -3.4499997440725565,
+      2.17500002682209
+     ]
+    },
+    {
+     "id": "F051",
+     "label": "F051",
+     "description": "blob-MB-SCig-R-R",
+     "position": [
+      1.9500003047287464,
+      -3.4249997437000275,
+      2.150000026449561
+     ]
+    },
+    {
+     "id": "F052",
+     "label": "F052",
+     "description": "image-PAL-BST-L-L",
+     "position": [
+      -1.2249997425824404,
+      0.12500030919909477,
+      -0.1250000074505806
+     ]
+    },
+    {
+     "id": "F053",
+     "label": "F053",
+     "description": "image-PAL-PAL-R-R",
+     "position": [
+      1.2250002939254045,
+      0.1500003095716238,
+      -0.1250000074505806
+     ]
+    },
+    {
+     "id": "F054",
+     "label": "F054",
+     "description": "blob-MB-RL-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      -3.6749997474253178,
+      1.1000000108033419
+     ]
+    },
+    {
+     "id": "F055",
+     "label": "F055",
+     "description": "blob-TH-AV-R-R",
+     "position": [
+      1.2500002942979336,
+      -0.7249997034668922,
+      1.6500000189989805
+     ]
+    },
+    {
+     "id": "F056",
+     "label": "F056",
+     "description": "blob-TH-AV-L-L",
+     "position": [
+      -1.2499997429549694,
+      -0.7249997034668922,
+      1.6500000189989805
+     ]
+    },
+    {
+     "id": "F057",
+     "label": "F057",
+     "description": "blob-VS-V4-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      -6.949999796226621,
+      0.04999999515712261
+     ]
+    },
+    {
+     "id": "F058",
+     "label": "F058",
+     "description": "blob-VS-AQ-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      -3.974999751895666,
+      2.200000027194619
+     ]
+    },
+    {
+     "id": "F059",
+     "label": "F059",
+     "description": "blob-TH-LGd-sh-R-R",
+     "position": [
+      2.500000312924385,
+      -1.8749997206032276,
+      2.050000024959445
+     ]
+    },
+    {
+     "id": "F060",
+     "label": "F060",
+     "description": "blob-TH-LGd-sh-L-L",
+     "position": [
+      -2.499999761581421,
+      -1.8749997206032276,
+      2.075000025331974
+     ]
+    },
+    {
+     "id": "F061",
+     "label": "F061",
+     "description": "blob-MY-MY-R-R",
+     "position": [
+      1.2500002942979336,
+      -6.049999782815576,
+      0.7500000055879354
+     ]
+    },
+    {
+     "id": "F062",
+     "label": "F062",
+     "description": "blob-MY-MY-L-L",
+     "position": [
+      -1.2499997429549694,
+      -6.049999782815576,
+      0.7500000055879354
+     ]
+    },
+    {
+     "id": "F063",
+     "label": "F063",
+     "description": "image-PAL-BAC-R-R",
+     "position": [
+      0.5500002838671207,
+      -0.024999693036079407,
+      0.1249999962747097
+     ]
+    },
+    {
+     "id": "F064",
+     "label": "F064",
+     "description": "image-PAL-BAC-L-L",
+     "position": [
+      -0.5499997325241566,
+      -0.024999693036079407,
+      0.1249999962747097
+     ]
+    },
+    {
+     "id": "F065",
+     "label": "F065",
+     "description": "blob-MY-NTS-L-L",
+     "position": [
+      -0.8499997369945049,
+      -6.949999796226621,
+      0.07499999552965164
+     ]
+    },
+    {
+     "id": "F066",
+     "label": "F066",
+     "description": "blob-MY-NTS-R-R",
+     "position": [
+      0.8500002883374691,
+      -6.924999795854092,
+      0.07499999552965164
+     ]
+    },
+    {
+     "id": "F067",
+     "label": "F067",
+     "description": "junction-MB-MB-L-L",
+     "position": [
+      -0.5999997332692146,
+      -3.199999740347266,
+      -0.25000000931322575
+     ]
+    },
+    {
+     "id": "F068",
+     "label": "F068",
+     "description": "junction-MB-MB-R-R",
+     "position": [
+      0.5750002842396498,
+      -3.199999740347266,
+      -0.25000000931322575
+     ]
+    },
+    {
+     "id": "F069",
+     "label": "F069",
+     "description": "blob-P-PC5-L-L",
+     "position": [
+      -1.774999750778079,
+      -4.224999755620956,
+      -1.0500000212341547
+     ]
+    },
+    {
+     "id": "F070",
+     "label": "F070",
+     "description": "blob-P-PC5-R-R",
+     "position": [
+      1.7500003017485142,
+      -4.199999755248427,
+      -1.0500000212341547
+     ]
+    },
+    {
+     "id": "F071",
+     "label": "F071",
+     "description": "blob-HY-MEPO-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      0.025000307708978653,
+      0.6000000033527613
+     ]
+    },
+    {
+     "id": "F072",
+     "label": "F072",
+     "description": "blob-TH-AV-L-L",
+     "position": [
+      -0.8249997366219759,
+      -0.5749997012317181,
+      1.225000012665987
+     ]
+    },
+    {
+     "id": "F073",
+     "label": "F073",
+     "description": "blob-TH-AV-R-R",
+     "position": [
+      0.800000287592411,
+      -0.5749997012317181,
+      1.225000012665987
+     ]
+    },
+    {
+     "id": "F074",
+     "label": "F074",
+     "description": "image-STR-STR-R-mid",
+     "position": [
+      2.7567148208618164e-07,
+      1.5500003304332495,
+      -0.10000000707805157
+     ]
+    },
+    {
+     "id": "F075",
+     "label": "F075",
+     "description": "blob-HY-STN-R-R",
+     "position": [
+      1.4250002969056368,
+      -2.149999724701047,
+      -0.500000013038516
+     ]
+    },
+    {
+     "id": "F076",
+     "label": "F076",
+     "description": "blob-HY-STN-L-L",
+     "position": [
+      -1.4499997459352016,
+      -2.149999724701047,
+      -0.475000012665987
+     ]
+    },
+    {
+     "id": "F077",
+     "label": "F077",
+     "description": "image-PAL-PAL-L-L",
+     "position": [
+      -1.9749997537583113,
+      -1.29999971203506,
+      -0.6250000149011612
+     ]
+    },
+    {
+     "id": "F078",
+     "label": "F078",
+     "description": "image-PAL-PAL-R-R",
+     "position": [
+      1.9750003051012754,
+      -1.29999971203506,
+      -0.6250000149011612
+     ]
+    },
+    {
+     "id": "F079",
+     "label": "F079",
+     "description": "image-HY-STN-L-L",
+     "position": [
+      -1.824999751523137,
+      -1.6749997176229954,
+      -0.1250000074505806
+     ]
+    },
+    {
+     "id": "F080",
+     "label": "F080",
+     "description": "image-HY-STN-R-R",
+     "position": [
+      1.8000003024935722,
+      -1.6749997176229954,
+      -0.1250000074505806
+     ]
+    },
+    {
+     "id": "F081",
+     "label": "F081",
+     "description": "image-CTXsp-BLAa-L-L",
+     "position": [
+      -2.9749997686594725,
+      -0.7499997038394213,
+      -0.7750000171363354
+     ]
+    },
+    {
+     "id": "F082",
+     "label": "F082",
+     "description": "image-CTXsp-BLAa-R-R",
+     "position": [
+      2.9750003200024366,
+      -0.7499997038394213,
+      -0.7750000171363354
+     ]
+    },
+    {
+     "id": "F083",
+     "label": "F083",
+     "description": "image-STR-MEA-L-L",
+     "position": [
+      -1.8999997526407242,
+      -1.9499997217208147,
+      -0.8250000178813934
+     ]
+    },
+    {
+     "id": "F084",
+     "label": "F084",
+     "description": "image-STR-MEA-R-R",
+     "position": [
+      1.9000003039836884,
+      -1.9499997217208147,
+      -0.8250000178813934
+     ]
+    },
+    {
+     "id": "F085",
+     "label": "F085",
+     "description": "image-STR-LSc-R-R",
+     "position": [
+      0.5750002842396498,
+      -0.39999969862401485,
+      2.6000000331550837
+     ]
+    },
+    {
+     "id": "F086",
+     "label": "F086",
+     "description": "image-STR-LSc-L-L",
+     "position": [
+      -0.5749997328966856,
+      -0.39999969862401485,
+      2.5750000327825546
+     ]
+    },
+    {
+     "id": "F087",
+     "label": "F087",
+     "description": "blob-CB-IP-L-L",
+     "position": [
+      -2.2749997582286596,
+      -6.299999786540866,
+      1.4000000152736902
+     ]
+    },
+    {
+     "id": "F088",
+     "label": "F088",
+     "description": "blob-CB-IP-R-R",
+     "position": [
+      2.275000309571624,
+      -6.299999786540866,
+      1.4000000152736902
+     ]
+    },
+    {
+     "id": "F089",
+     "label": "F089",
+     "description": "blob-other-Mmd-R-R",
+     "position": [
+      0.1750002782791853,
+      -2.7499997336417437,
+      -0.6750000156462193
+     ]
+    },
+    {
+     "id": "F090",
+     "label": "F090",
+     "description": "blob-other-Mmd-L-L",
+     "position": [
+      -0.19999972730875015,
+      -2.7499997336417437,
+      -0.6750000156462193
+     ]
+    },
+    {
+     "id": "F091",
+     "label": "F091",
+     "description": "junction-fiber tracts-arb-R-R",
+     "position": [
+      0.725000286474824,
+      -5.749999778345227,
+      1.125000011175871
+     ]
+    },
+    {
+     "id": "F092",
+     "label": "F092",
+     "description": "junction-CB-CB-L-L",
+     "position": [
+      -0.7249997351318598,
+      -5.774999778717756,
+      1.125000011175871
+     ]
+    },
+    {
+     "id": "F093",
+     "label": "F093",
+     "description": "blob-CB-PYR-R-R",
+     "position": [
+      0.40000028163194656,
+      -6.999999796971679,
+      1.6250000186264515
+     ]
+    },
+    {
+     "id": "F094",
+     "label": "F094",
+     "description": "blob-CB-PYR-L-L",
+     "position": [
+      -0.3999997302889824,
+      -6.999999796971679,
+      1.6250000186264515
+     ]
+    },
+    {
+     "id": "F095",
+     "label": "F095",
+     "description": "image-fiber tracts-arb-L-L",
+     "position": [
+      -1.4249997455626726,
+      -7.174999799579382,
+      0.9500000085681677
+     ]
+    },
+    {
+     "id": "F096",
+     "label": "F096",
+     "description": "image-CB-COPY-R-R",
+     "position": [
+      1.4250002969056368,
+      -7.174999799579382,
+      0.9500000085681677
+     ]
+    },
+    {
+     "id": "F097",
+     "label": "F097",
+     "description": "blob-fiber tracts-mlf-R-R",
+     "position": [
+      0.15000027790665627,
+      -4.64999976195395,
+      0.8250000067055225
+     ]
+    },
+    {
+     "id": "F098",
+     "label": "F098",
+     "description": "blob-fiber tracts-mlf-L-L",
+     "position": [
+      -0.1499997265636921,
+      -4.64999976195395,
+      0.8250000067055225
+     ]
+    },
+    {
+     "id": "F099",
+     "label": "F099",
+     "description": "image-CB-NOD-L-L",
+     "position": [
+      -1.8499997518956661,
+      -6.599999791011214,
+      0.7750000059604645
+     ]
+    },
+    {
+     "id": "F100",
+     "label": "F100",
+     "description": "image-CB-NOD-R-R",
+     "position": [
+      1.8500003032386303,
+      -6.574999790638685,
+      0.7750000059604645
+     ]
+    },
+    {
+     "id": "F101",
+     "label": "F101",
+     "description": "blob-fiber tracts-alv-R-R",
+     "position": [
+      2.9000003188848495,
+      -2.32499972730875,
+      1.5500000175088644
+     ]
+    },
+    {
+     "id": "F102",
+     "label": "F102",
+     "description": "blob-fiber tracts-alv-L-L",
+     "position": [
+      -2.9249997679144144,
+      -2.32499972730875,
+      1.5250000171363354
+     ]
+    }
+   ]
+  }
+ ]
+}

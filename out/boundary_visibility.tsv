@@ -1,0 +1,183 @@
+a	b	n_vox	grad_snr	contrast
+ft:lot	grey	58472	19.301	2.093
+ft:alv	grey	228819	17.527	1.126
+ft:opt	grey	9651	15.608	2.626
+ft:arb	grey	556595	13.668	1.386
+grey	outside	1960331	13.382	2.989
+grey	vs:AQ	20918	12.482	2.570
+ft:mtt	grey	10635	11.620	1.331
+grey	vs:V4	63157	11.548	1.636
+ft:arb	outside	1619	10.771	1.364
+ft:alv	vs:VL	32060	10.645	1.439
+ft:fp	grey	5903	10.619	1.788
+ft:gVIIn	grey	2346	10.233	2.497
+vs:SEZ	vs:VL	6067	9.962	1.152
+ft:df	outside	1244	9.565	5.565
+ft:ccs	grey	6461	9.274	1.733
+grey	vs:VL	63874	9.055	2.004
+ft:ccb	grey	117355	9.041	1.761
+ft:alv	outside	27567	8.947	3.738
+ft:arb	vs:V4	9644	8.840	0.251
+ft:fxs	grey	308	8.652	0.755
+ft:sm	outside	2121	8.498	4.048
+ft:act	grey	17920	8.380	1.568
+ft:opt	outside	185	8.158	3.049
+ft:aco	outside	108	8.117	2.646
+ft:sm	grey	16446	7.918	1.303
+grey	vs:V3	49223	7.832	2.071
+ft:cpd	grey	32675	7.729	2.462
+ft:aco	grey	52033	7.724	2.267
+ft:dhc	grey	14747	7.491	1.959
+ft:pc	outside	225	7.426	4.506
+ft:fx	grey	19603	7.308	1.526
+ft:df	grey	628	7.296	2.145
+ft:cing	grey	79263	7.274	1.719
+ft:ccg	grey	30878	7.266	1.792
+ft:fr	grey	17520	7.247	1.645
+grey	vs:SEZ	2300	7.118	1.525
+ft:ccg	vs:SEZ	2111	7.080	0.724
+ft:fa	vs:SEZ	1362	7.024	0.625
+ft:ccb	vs:SEZ	6126	7.005	0.642
+grey	vs:chpl	34275	6.841	2.042
+vs:AQ	vs:V4	87	6.624	0.671
+ft:fx	ft:fxs	211	6.582	1.801
+ft:alv	ft:int	270	6.357	2.041
+ft:ec	grey	119401	6.350	0.905
+ft:alv	ft:fi	4850	6.200	1.490
+ft:fiber tracts	ft:fxs	394	6.194	1.698
+ft:ec	outside	1226	6.153	2.142
+ft:dhc	outside	1105	6.058	4.667
+ft:alv	vs:chpl	3820	6.050	1.553
+grey	vs:c	369	6.001	1.187
+ft:sm	vs:V3	4951	5.973	1.430
+ft:pc	vs:V3	325	5.914	0.942
+ft:fiber tracts	vs:V3	3885	5.837	0.391
+ft:int	grey	87057	5.836	2.275
+ft:alv	ft:dhc	6142	5.777	1.482
+ft:ccg	vs:VL	2086	5.690	0.698
+ft:dhc	vs:V3	87	5.671	0.604
+ft:arb	vs:chpl	2383	5.655	0.404
+ft:ccb	outside	1065	5.523	4.236
+ft:st	grey	18158	5.295	1.562
+ft:dhc	ft:fiber tracts	378	5.293	0.027
+ft:st	outside	70	5.247	2.659
+ft:pc	grey	6676	5.202	1.726
+ft:fiber tracts	ft:sm	743	5.193	0.817
+ft:fiber tracts	ft:fx	1316	5.023	0.577
+ft:fiber tracts	grey	865815	4.896	1.694
+ft:vhc	grey	2754	4.880	1.946
+ft:ec	ft:fiber tracts	4829	4.843	0.786
+ft:fa	vs:VL	446	4.729	0.863
+ft:ccb	vs:chpl	319	4.694	0.771
+ft:sm	vs:chpl	125	4.636	1.423
+ft:fa	grey	33557	4.607	1.755
+outside	vs:VL	1558	4.556	1.100
+ft:alv	ft:cpd	2335	4.432	2.484
+ft:alv	ft:ec	3414	4.426	0.061
+ft:ec	ft:fp	680	4.281	0.775
+ft:act	outside	150	4.216	4.921
+ft:st	vs:VL	267	4.214	0.793
+ft:ccb	vs:VL	18296	4.171	0.772
+outside	vs:V4	3852	4.130	1.051
+outside	vs:V3	5366	4.099	1.189
+ft:icp	vs:V4	3024	4.028	0.768
+ft:ccs	outside	674	3.980	4.739
+ft:alv	ft:fp	13044	3.965	1.118
+ft:act	ft:fiber tracts	669	3.927	0.557
+ft:icp	vs:chpl	484	3.894	1.333
+ft:fi	outside	30381	3.868	2.837
+ft:alv	ft:opt	866	3.863	2.911
+ft:VIIn	grey	10882	3.751	2.451
+ft:fiber tracts	vs:V4	698	3.704	0.096
+ft:scp	grey	67423	3.633	2.250
+ft:ml	grey	48212	3.468	1.963
+ft:aco	ft:fiber tracts	1201	3.419	0.451
+ft:fiber tracts	vs:VL	10564	3.393	0.353
+ft:fiber tracts	vs:chpl	2146	3.354	0.239
+ft:ccs	ft:cing	7224	3.333	0.080
+ft:dhc	ft:fp	17397	3.315	0.289
+ft:fiber tracts	ft:mtt	273	3.303	0.503
+ft:ec	vs:VL	1686	3.288	1.113
+ft:fiber tracts	outside	236727	3.182	1.486
+ft:alv	ft:cing	580	3.144	0.992
+ft:ccs	ft:dhc	5364	3.125	0.652
+ft:vhc	outside	2568	3.096	6.022
+ft:act	vs:V3	85	3.088	1.198
+ft:fi	ft:vhc	484	3.066	0.309
+ft:lot	outside	39298	2.984	1.350
+ft:fi	grey	9599	2.935	1.987
+ft:ccb	ft:ec	258	2.880	0.725
+ft:alv	ft:ccb	8090	2.786	1.078
+ft:alv	ft:ccs	4910	2.733	1.025
+ft:cpd	ft:fiber tracts	522	2.711	0.723
+ft:em	grey	29519	2.669	0.534
+ft:fiber tracts	ft:opt	23478	2.604	0.940
+ft:ccs	vs:VL	2032	2.559	0.842
+ft:ccb	ft:dhc	2936	2.551	0.509
+ft:alv	ft:fiber tracts	7643	2.524	0.971
+vs:V3	vs:VL	66	2.491	0.022
+ft:fx	outside	113	2.456	4.324
+ft:cpd	outside	15051	2.413	2.234
+ft:fi	vs:V3	2321	2.405	0.426
+ft:ccg	outside	44	2.372	3.797
+outside	vs:chpl	3719	2.364	1.925
+ft:act	ft:fx	165	2.327	0.058
+ft:fiber tracts	ft:st	12080	2.320	0.363
+ft:mfb	grey	5788	2.299	0.856
+ft:vhc	vs:V3	2633	2.261	0.671
+vs:V3	vs:chpl	8458	2.253	0.216
+ft:cing	ft:fp	8338	2.216	0.134
+ft:fx	ft:sm	332	2.194	0.399
+ft:icp	grey	30957	2.156	2.750
+ft:fiber tracts	ft:fp	46619	2.092	0.182
+ft:ccb	ft:cing	26852	2.080	0.010
+ft:ccg	ft:fiber tracts	4090	2.071	0.213
+vs:V4	vs:chpl	21962	2.058	0.091
+ft:fi	vs:VL	15033	1.952	0.367
+ft:fiber tracts	ft:int	25038	1.925	0.494
+ft:fiber tracts	ft:och	9228	1.878	1.093
+ft:ccb	ft:df	2208	1.830	1.097
+ft:fa	ft:fiber tracts	4694	1.764	0.339
+ft:mcp	grey	25158	1.763	2.581
+ft:ccg	ft:cing	3995	1.741	0.102
+ft:dhc	ft:ec	321	1.736	0.942
+ft:arb	ft:fiber tracts	5364	1.729	0.184
+ft:cing	ft:fiber tracts	430	1.678	0.269
+ft:fi	ft:st	982	1.631	0.624
+ft:arb	ft:scp	2258	1.607	0.635
+ft:alv	ft:df	166	1.590	1.889
+ft:arb	ft:mcp	6099	1.566	0.894
+ft:ccs	ft:fp	4782	1.534	0.236
+ft:fiber tracts	ft:lot	161	1.524	0.379
+ft:cing	ft:fa	3243	1.482	0.080
+ft:VIIn	ft:gVIIn	110	1.471	0.335
+ft:fi	ft:fiber tracts	2126	1.409	0.088
+ft:mcp	outside	12681	1.398	4.632
+ft:ccg	ft:fa	4789	1.358	0.221
+ft:ccs	ft:fiber tracts	16772	1.354	0.335
+ft:py	grey	23797	1.329	2.769
+ft:fi	vs:chpl	11745	1.306	0.232
+ft:ccb	ft:fiber tracts	47774	1.256	0.276
+vs:VL	vs:chpl	34337	1.215	0.177
+ft:fiber tracts	ft:mcp	11441	1.157	0.867
+ft:fi	ft:opt	20	1.152	1.647
+ft:icp	outside	9580	1.080	2.823
+ft:aco	ft:act	2604	1.038	1.907
+ft:py	outside	5411	0.990	4.396
+ft:fiber tracts	ft:ml	1986	0.985	0.169
+ft:scp	outside	10716	0.957	1.426
+ft:icp	ft:scp	64	0.949	0.830
+ft:ccb	ft:ccg	4060	0.946	0.105
+ft:arb	ft:icp	3533	0.945	1.090
+ft:ccb	ft:ccs	1304	0.943	0.104
+ft:cc	outside	176	0.908	40.654
+ft:fiber tracts	ft:scp	1165	0.842	0.524
+ft:ml	outside	580	0.839	1.835
+ft:cc	grey	17837	0.802	0.493
+ft:fiber tracts	ft:icp	11573	0.568	1.124
+ft:cpd	ft:ml	470	0.483	0.720
+ft:och	ft:opt	583	0.455	0.715
+ft:cpd	ft:int	1632	0.435	0.386
+ft:ml	ft:py	92	0.367	1.349
+ft:fiber tracts	ft:py	3005	0.280	1.149
+ft:icp	ft:mcp	253	0.275	1.418
