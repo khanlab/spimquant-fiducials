@@ -1,0 +1,3 @@
+a	a_name	b	b_name	dist_um	a_label	b_label
+fTRE:cerebellum_midline_posterior	cerebellum midline posterior	generated:P10	blob fiber tracts arb	490	CUL4, 5-R (right Lobules IV-V)	arb-R (right arbor vitae)
+fTRE:RV_anteromedial	RV anteromedial	generated:P01	blob STR STR	730	VL-R (right lateral ventricle)	STR-R (right Striatum)

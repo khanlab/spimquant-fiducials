@@ -48,7 +48,8 @@ df = pd.read_csv(a.table, sep="\t").head(a.n)
 ijk = np.array([np.round(inv @ [r.x_mm, r.y_mm, r.z_mm, 1])[:3].astype(int)
                 for _, r in df.iterrows()])
 ids = df["fid_id"].astype(str).tolist() if "fid_id" in df else [str(i) for i in df.index]
-COL = {"named": "#ff3b30", "blob": "#34c759", "image": "#0a84ff", "junction": "#ffcc00"}
+COL = {"named": "#ff3b30", "blob": "#34c759", "image": "#0a84ff", "junction": "#ffcc00",
+       "fTRE": "#ff9f0a", "generated": "#34c759"}
 cols = [COL.get(s, "white") for s in df.source]
 ext = dict(origin="lower", cmap="gray", vmin=0, vmax=1, interpolation="bilinear")
 
