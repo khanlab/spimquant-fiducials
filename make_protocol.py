@@ -139,13 +139,13 @@ def main():
     ap.add_argument("--tpl-mask", required=True)
     ap.add_argument("--tpl-dseg", required=True, help="seg-all dseg (template grid)")
     ap.add_argument("--tpl-dseg-tsv", required=True)
-    ap.add_argument("--warp", required=True, help="from-subject_to-<tpl> xfm.nii.gz")
-    ap.add_argument("--sub-ref", required=True,
+    ap.add_argument("--warp", required=False, help="from-subject_to-<tpl> xfm.nii.gz")
+    ap.add_argument("--sub-ref", required=False,
                     help="any subject-space level-L nifti from SPIMquant (defines the grid)")
     ap.add_argument("--level", type=int, default=5, help="pyramid level of --sub-ref")
-    ap.add_argument("--image-name", required=True, help="file name raters will open")
-    ap.add_argument("--orientation", required=True, help="OrientationStringXYZ")
-    ap.add_argument("--channel", type=int, required=True)
+    ap.add_argument("--image-name", required=False, help="file name raters will open")
+    ap.add_argument("--orientation", required=False, help="OrientationStringXYZ")
+    ap.add_argument("--channel", type=int)
     ap.add_argument("--channel-name", default="")
     ap.add_argument("--points3d", help="tsv with x_mm,y_mm,z_mm,fid_id,fid_name (template RAS)")
     ap.add_argument("--groups", default="point3d,barrel,hippo,border,probe")
@@ -154,8 +154,14 @@ def main():
     ap.add_argument("--jitter-um", type=float, default=0,
                     help="random offset added to initial positions")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--template-only", action="store_true",
+                    help="write a template-space protocol: positions and view vectors in template "
+                         "RAS; no subject needed (the landmark page aligns the template itself)")
+    ap.add_argument("--id", default="spimquant-fiducials", help="protocol id")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    if not a.template_only and not (a.warp and a.sub_ref and a.image_name and a.orientation and a.channel is not None):
+        ap.error("--warp, --sub-ref, --image-name, --orientation and --channel are needed unless --template-only")
     groups = a.groups.split(",")
     rng = np.random.default_rng(a.seed)
 
@@ -182,15 +188,26 @@ def main():
         lut[[i for i, s in ab.items() if i <= LMAX and pred(s)]] = True
         return lut[tlab]
 
-    mp = Mapping(a.warp, a.sub_ref, a.level)
-    res = mp.fit_affine(v2mm(np.argwhere(tmask)))
-    print(f"affine fit to warp: residual median {np.median(res):.0f} um, "
-          f"95% {np.percentile(res, 95):.0f} um (initial positions are this far off "
-          f"the deformable mapping)")
+    if a.template_only:
+        mp, res = None, np.array([0.0])
+    else:
+        mp = Mapping(a.warp, a.sub_ref, a.level)
+        res = mp.fit_affine(v2mm(np.argwhere(tmask)))
+        print(f"affine fit to warp: residual median {np.median(res):.0f} um, "
+              f"95% {np.percentile(res, 95):.0f} um (initial positions are this far off "
+              f"the deformable mapping)")
 
     lms = []
 
     def add(lid, name, group, mm, definition, view, clicks, extra=None):
+        if a.template_only:
+            lm = dict(id=lid, name=name, group=group, definition=definition,
+                      template_mm=[round(float(x), 4) for x in mm], view=view, clicks=clicks,
+                      reference_png=thumb(timg, taff, mm))
+            if extra:
+                lm.update(extra)
+            lms.append(lm)
+            return
         p_aff = mp.affine(mm)[0]
         pos0 = mp.mm_to_l0(p_aff)[0]
         if a.jitter_um > 0:
@@ -216,6 +233,11 @@ def main():
         v_t = v_t - np.dot(v_t, u_t) * u_t
         v_t /= np.linalg.norm(v_t)
         n_t = np.cross(u_t, v_t) if n_tpl is None else np.asarray(n_tpl, float)
+        r = lambda a: [round(float(x), 5) for x in a]
+        if a.template_only:
+            n_t = n_t - np.dot(n_t, u_t) * u_t - np.dot(n_t, v_t) * v_t
+            n_t /= np.linalg.norm(n_t)
+            return dict(kind=kind, normal=r(n_t), u=r(u_t), v=r(v_t), **kw)
         u = mp.vec_tpl_to_phys(u_t)
         v = mp.vec_tpl_to_phys(v_t)
         v = v - np.dot(v, u) * u
@@ -403,6 +425,13 @@ def main():
                 extra=dict(hemi=hemi, area=area,
                            normal_tpl=[round(float(x), 5) for x in nrm]))
 
+    if a.template_only:
+        proto = dict(protocol=a.id, version=2, space="template", template="ABAv3",
+                     template_image=Path(a.tpl_anat).name, landmarks=lms)
+        Path(a.out).write_text(json.dumps(proto))
+        print(f"{len(lms)} landmarks -> {a.out} (template space)")
+        print(pd.Series([l["group"] for l in lms]).value_counts().to_string())
+        return
     proto = dict(
         protocol="spimquant-fiducials", version=1,
         image=dict(name=a.image_name, orientation=a.orientation, channel=a.channel,
