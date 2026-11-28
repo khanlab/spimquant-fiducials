@@ -32,6 +32,12 @@ ap.add_argument("--edge-margin-um", type=float, default=750)
 ap.add_argument("--vox-um", type=float, default=25)
 ap.add_argument("--exclude", type=int, nargs="*", default=[],
                 help="cand_ids rejected on review (artefacts etc.)")
+ap.add_argument("--anat", default=None,
+                help="template image; enables the saturation-artefact filter")
+ap.add_argument("--sat-level", type=float, default=250,
+                help="intensity treated as saturated (ABAv3 is uint8-ranged)")
+ap.add_argument("--min-sat-dist-um", type=float, default=150,
+                help="reject candidates this close to saturated voxels")
 a = ap.parse_args()
 
 c = pd.read_csv(a.candidates, sep="\t", index_col="cand_id")
@@ -39,8 +45,24 @@ thr = np.where(c.source == "named", a.max_amb_named, a.max_amb)
 m = a.edge_margin_um / a.vox_um
 ijk = c[["i", "j", "k"]].to_numpy()
 edge_ok = ((ijk >= m) & (ijk < np.array(a.shape) - m)).all(1)
+sat_ok = np.ones(len(c), bool)
+if a.anat:
+    # ABAv3 has clipped sheets (midline seam, frontal pole, OB junction,
+    # posterior cerebellum) that point detectors latch onto
+    import nibabel as nib
+    from scipy import ndimage as ndi
+    im = nib.load(a.anat)
+    sat = np.asarray(im.dataobj) >= a.sat_level
+    dist = ndi.distance_transform_edt(~sat) * a.vox_um
+    vox = np.round((np.linalg.inv(im.affine) @ np.c_[
+        c[["x_mm", "y_mm", "z_mm"]].to_numpy(), np.ones(len(c))].T)[:3]).astype(int)
+    vox = np.clip(vox.T, 0, np.array(sat.shape) - 1)
+    c["dist_saturated_um"] = dist[tuple(vox.T)]
+    sat_ok = (c.dist_saturated_um >= a.min_sat_dist_um).to_numpy()
+    print(f"saturation filter: {(~sat_ok).sum()} candidates within "
+          f"{a.min_sat_dist_um:.0f} um of saturated voxels")
 ok = ((c.tier == "point") & c.interior & (c.ambiguity.fillna(1) < thr)
-      & edge_ok & ~c.index.isin(a.exclude))
+      & edge_ok & sat_ok & ~c.index.isin(a.exclude))
 c["struct"] = [l.rpartition("-")[0] or l for l in c.label]
 used_struct = set()
 c["sel_score"] = c.score + a.named_bonus * (c.source == "named")

@@ -15,8 +15,10 @@ D=data/tpl-ABAv3
 AFIDs-style subset (10 midline + 10 bilateral pairs, seconds, no rerun):
 
 ```bash
-.venv/bin/python select_afids.py out/candidates.tsv out/mafids --exclude 2417
+.venv/bin/python select_afids.py out/candidates.tsv out/mafids --exclude 2417 --anat ${D}_anat.nii.gz
 .venv/bin/python gallery.py ${D}_anat.nii.gz out/mafids.tsv out/gal_mafids --n 30 --cols 5
+# whole-brain context: overview of all points + per-point full slices with zoom
+.venv/bin/python context.py ${D}_anat.nii.gz ${D}_seg-all_dseg.nii.gz out/mafids.tsv out/ctx_mafids
 ```
 
 Setup: `uv venv .venv && uv pip install -p .venv nibabel scipy scikit-image numpy pandas matplotlib`.
@@ -29,6 +31,7 @@ Setup: `uv venv .venv && uv pip install -p .venv nibabel scipy scikit-image nump
 - `fiducials.tsv`, `gallery_selected.png`: greedy 103-point set (`gal_named.png`, `gal_auto.png` subsets)
 - `mafids.{tsv,fcsv}`, `gal_mafids.png`: AFIDs-style 30-point set
 - `boundary_visibility.tsv`: per class-pair contrast
+- `ctx_mafids_overview.png`, `ctx_mafids_points.png`, `ctx_fiducials103_overview.png`: whole-brain context
 
 Runtime ~15 min on the 25 µm template (12 cores), mostly junction search + ambiguity.
 
@@ -55,6 +58,12 @@ Allen ontology from `api.brain-map.org/api/v2/structure_graph_download/1.json`.
   autofluorescence. Rerun on a SPIMquant cohort template before finalising.
 - Cortex and hippocampus yield almost no point-tier fiducials. They need
   curve/surface fiducials (e.g. pial / white-matter normal distance).
-- The template has a bright midline seam near the genu; check midline candidates.
+- ABAv3 has saturated (>=250) sheets: a 2-voxel midline seam (x=227-228), the
+  frontal pole / olfactory bulb junction (one connected ~27k-voxel component), and
+  small patches at the back of the cerebellum. Detectors latch onto them;
+  `select_afids.py --anat` drops candidates within 150 um (329 candidates).
+  This removes the cc genu and all olfactory points from the 30-point set.
+- Coverage: after that filter nothing in the 30-point set lies anterior to the ac; cortex
+  (except RSP) and hippocampus are empty; hindbrain/cerebellum dominate.
 - Brain-extreme points (olfactory bulb tip, dorsal extreme) are poorly localised
   and prone to damage in SPIM.
