@@ -1,0 +1,27 @@
+{
+ "Description": "Manual anatomical landmarks, imported from 3D Slicer markups.",
+ "Sources": [
+  "sub-AS135M5_ses-11m_acq-GRE_rec-avgecho_run-1_T2starw.nii.gz"
+ ],
+ "Protocol": "ideol3-fTRE",
+ "Rater": "ideol3",
+ "Session": "1",
+ "CoordinateSpace": "voxel index (i, j, k) of the image, first voxel 0 (BIDS convention)",
+ "VoxelSize0_um_xyz": [
+  100.0,
+  100.0,
+  100.0
+ ],
+ "PlacedOn": {
+  "image": "sub-AS135M5_ses-11m_acq-GRE_rec-avgecho_run-1_T2starw.nii.gz",
+  "level": 0,
+  "voxel_size_um": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "tool": "3D Slicer",
+  "markups": "/nfs/trident3/mri/prado/ki3/derivatives/manual_landmarks/sub-AS135M5/ses-11m/anat/sub-AS135M5_ses-11m_acq-GRE_from-T2starw_landmarks.json",
+  "note": "placement resolution is that of the image placed on, not level 0"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "@schema": "https://raw.githubusercontent.com/slicer/slicer/master/Modules/Loadable/Markups/Resources/Schema/markups-schema-v1.0.3.json#",
+ "markups": [
+  {
+   "type": "Fiducial",
+   "coordinateSystem": "RAS",
+   "coordinateUnits": "mm",
+   "controlPoints": [
+    {
+     "id": "1",
+     "label": "3V_dorsal_center",
+     "position": [
+      5.392911586678419,
+      -7.75354114358054,
+      -2.922927994281055
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "2",
+     "label": "CA_lumen_center",
+     "position": [
+      5.552491917839793,
+      -11.689855978894432,
+      -3.0285759940743455
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "3",
+     "label": "CC_genu",
+     "position": [
+      4.967364036914756,
+      -5.9715607789451965,
+      -2.711631994694472
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "4",
+     "label": "LH_dorsal_apex",
+     "position": [
+      3.82370499692491,
+      -8.844006739849927,
+      -1.4790719971060757
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "5",
+     "label": "LH_rostral_tip",
+     "position": [
+      4.701396818312466,
+      -7.833331309161226,
+      -2.465119995176793
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "6",
+     "label": "LV_anteromedial",
+     "position": [
+      4.470059586926944,
+      -5.376808616177038,
+      -3.4305504616207694
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "7",
+     "label": "LV_dorsolateral",
+     "position": [
+      4.009882049946512,
+      -7.062026375214586,
+      -2.3594719953835015
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "8",
+     "label": "LV_dorsomedial_arc",
+     "position": [
+      3.983285328086284,
+      -6.450301772429318,
+      -2.3594719953835
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "9",
+     "label": "RH_dorsal_apex",
+     "position": [
+      6.775941123410329,
+      -8.8174100179897,
+      -1.40863999724388
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "10",
+     "label": "RH_rostral_tip",
+     "position": [
+      5.924846023883001,
+      -7.913121474741914,
+      -2.289039995521306
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "11",
+     "label": "RV_anteromedial",
+     "position": [
+      5.9226165659645815,
+      -5.337348532736224,
+      -3.5050530369186648
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "12",
+     "label": "RV_dorsomedial_arc",
+     "position": [
+      6.669554235969413,
+      -6.530091938010006,
+      -2.2538239955902086
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "13",
+     "label": "cerebellum_L_lateral",
+     "position": [
+      2.121514797870253,
+      -12.301580581679698,
+      -3.8385439924895777
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "14",
+     "label": "cerebellum_R_lateral",
+     "position": [
+      9.14304936897071,
+      -12.461160912841073,
+      -3.4511679932475103
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "15",
+     "label": "cerebellum_midline_posterior",
+     "position": [
+      5.552491917839793,
+      -13.551626509110461,
+      -2.8877119943499574
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "16",
+     "label": "cortex_L_lateral",
+     "position": [
+      0.1676691085488964,
+      -9.428483238941793,
+      -3.6493707226449135
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "17",
+     "label": "cortex_R_lateral",
+     "position": [
+      10.697269862922308,
+      -9.042083488228348,
+      -3.505247266451747
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "18",
+     "label": "midbrain_L_lateral",
+     "position": [
+      3.096947445439813,
+      -10.597698411023357,
+      -3.309679616347459
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "19",
+     "label": "midbrain_R_lateral",
+     "position": [
+      7.891223211037703,
+      -10.39735678063207,
+      -3.2472613742879526
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "20",
+     "label": "striatum_L_dorsomedial",
+     "position": [
+      3.850301718785138,
+      -5.9715607789451965,
+      -2.676415994763375
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "21",
+     "label": "striatum_L_ventrolateral",
+     "position": [
+      1.8623041657869142,
+      -8.373102245040299,
+      -3.324097483874324
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "22",
+     "label": "striatum_R_dorsomedial",
+     "position": [
+      6.509973904808039,
+      -5.891770613364509,
+      -2.7468479946255693
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "23",
+     "label": "striatum_R_ventrolateral",
+     "position": [
+      8.983469037809336,
+      -8.01950836218283,
+      -2.9933599941432463
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "24",
+     "label": "thalamus_L_lateral",
+     "position": [
+      2.5962170985477155,
+      -8.880311500492478,
+      -3.819953909366577
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "25",
+     "label": "thalamus_R_lateral",
+     "position": [
+      8.22581375658488,
+      -8.680716854887022,
+      -3.6943966076754746
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "26",
+     "label": "visualcortex_L_lateral",
+     "position": [
+      1.1177601929839245,
+      -10.64973980658658,
+      -1.7689941933073026
+     ],
+     "positionStatus": "defined"
+    },
+    {
+     "id": "27",
+     "label": "visualcortex_R_lateral",
+     "position": [
+      9.790110501040303,
+      -10.29411495545158,
+      -1.4617827324631956
+     ],
+     "positionStatus": "defined"
+    }
+   ]
+  }
+ ]
+}

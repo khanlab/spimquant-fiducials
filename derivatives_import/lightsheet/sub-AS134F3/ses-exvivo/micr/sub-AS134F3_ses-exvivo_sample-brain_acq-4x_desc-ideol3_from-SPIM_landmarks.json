@@ -1,0 +1,27 @@
+{
+ "Description": "Manual anatomical landmarks, imported from 3D Slicer markups.",
+ "Sources": [
+  "sub-AS134F3_ses-exvivo_sample-brain_acq-4x_SPIM.ims"
+ ],
+ "Protocol": "ideol3-fTRE",
+ "Rater": "ideol3",
+ "Session": "1",
+ "CoordinateSpace": "level-0 voxel index (x, y, z) of the image; x is the fastest array axis; integers are voxel centres",
+ "VoxelSize0_um_xyz": [
+  1.625,
+  1.625,
+  2.201
+ ],
+ "PlacedOn": {
+  "image": "sub-AS134F3_ses-exvivo_sample-brain_acq-4x_stain-Iba1_level-5_SPIM.nii.gz",
+  "level": 5,
+  "voxel_size_um": [
+   52.0,
+   52.0,
+   70.43
+  ],
+  "tool": "3D Slicer",
+  "markups": "/nfs/trident3/lightsheet/prado/mouse_app_lecanemab_ki3_aggregated/derivatives/manual_landmarks/sub-AS134F3/ses-exvivo/micr/sub-AS134F3_ses-exvivo_sample-brain_acq-4x_from-SPIM_landmarks.json",
+  "note": "placement resolution is that of the image placed on, not level 0"
+ }
+}

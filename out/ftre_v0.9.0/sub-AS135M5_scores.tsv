@@ -1,0 +1,28 @@
+rater	session	landmark	group	name	err_um	dR_um	dA_um	dS_um
+ideol3	1	3V_dorsal_center	point3d	3V dorsal center	89.48	-42.89	53.16	-57.80
+ideol3	1	CA_lumen_center	point3d	CA lumen center	71.31	43.09	-22.25	-52.29
+ideol3	1	CC_genu	point3d	CC genu	85.70	17.83	61.88	56.55
+ideol3	1	LH_dorsal_apex	point3d	LH dorsal apex	190.97	139.96	53.81	-118.26
+ideol3	1	LH_rostral_tip	point3d	LH rostral tip	138.77	44.86	-95.96	-89.64
+ideol3	1	LV_anteromedial	point3d	LV anteromedial	117.07	-40.71	88.76	-64.57
+ideol3	1	LV_dorsolateral	point3d	LV dorsolateral	68.50	50.94	-37.88	-25.73
+ideol3	1	LV_dorsomedial_arc	point3d	LV dorsomedial arc	125.06	49.34	-66.15	-93.97
+ideol3	1	RH_dorsal_apex	point3d	RH dorsal apex	121.86	113.65	29.92	-32.21
+ideol3	1	RH_rostral_tip	point3d	RH rostral tip	126.39	22.27	102.57	-70.41
+ideol3	1	RV_anteromedial	point3d	RV anteromedial	23.04	12.98	18.94	1.98
+ideol3	1	RV_dorsomedial_arc	point3d	RV dorsomedial arc	79.49	-23.25	40.66	-64.23
+ideol3	1	cerebellum_L_lateral	point3d	cerebellum L lateral	190.64	189.68	16.80	9.10
+ideol3	1	cerebellum_R_lateral	point3d	cerebellum R lateral	311.55	-77.14	299.24	-39.58
+ideol3	1	cerebellum_midline_posterior	point3d	cerebellum midline posterior	195.53	70.05	59.23	-172.67
+ideol3	1	cortex_L_lateral	point3d	cortex L lateral	342.67	42.43	160.99	-299.51
+ideol3	1	cortex_R_lateral	point3d	cortex R lateral	378.88	23.35	59.05	-373.52
+ideol3	1	midbrain_L_lateral	point3d	midbrain L lateral	170.75	98.63	94.37	102.59
+ideol3	1	midbrain_R_lateral	point3d	midbrain R lateral	103.56	94.51	39.05	16.37
+ideol3	1	striatum_L_dorsomedial	point3d	striatum L dorsomedial	149.89	-36.26	121.83	-79.43
+ideol3	1	striatum_L_ventrolateral	point3d	striatum L ventrolateral	207.60	201.83	39.13	-28.84
+ideol3	1	striatum_R_dorsomedial	point3d	striatum R dorsomedial	88.10	86.40	-12.84	-11.50
+ideol3	1	striatum_R_ventrolateral	point3d	striatum R ventrolateral	208.04	117.40	35.13	-168.12
+ideol3	1	thalamus_L_lateral	point3d	thalamus L lateral	183.37	158.17	80.32	46.44
+ideol3	1	thalamus_R_lateral	point3d	thalamus R lateral	83.97	-53.27	42.77	-48.83
+ideol3	1	visualcortex_L_lateral	point3d	visualcortex L lateral	222.90	46.93	-101.98	192.56
+ideol3	1	visualcortex_R_lateral	point3d	visualcortex R lateral	159.75	126.49	-92.96	-29.66
