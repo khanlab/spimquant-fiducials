@@ -1,0 +1,83 @@
+id	group	name	x0	y0	z0
+P01	point3d	blob STR STR	2432.46	6340.56	996.84
+P02	point3d	anterior commissure midline centroid	2402.83	5859.05	1351.03
+P03	point3d	posterior commissure midline centroid	2446.31	4413.52	792.67
+P04	point3d	interpeduncular nucleus centroid	2418.94	4027.34	1431.88
+P05	point3d	blob MB RL	2443.15	3841.04	1062.47
+P06	point3d	blob VS AQ	2462.18	3691.73	772.25
+P07	point3d	blob P P	2415.47	3599.71	1527.89
+P08	point3d	image MB MB	2410.18	3386.68	1137.31
+P09	point3d	blob VS V4	2435.4	2752.16	1289.4
+P10	point3d	blob fiber tracts arb	2462.61	2088.58	917.06
+P11	point3d	blob TH AD	2087.6	5415.83	820.82
+P12	point3d	blob TH AD	2808.02	5425.84	855.94
+P13	point3d	lateral habenula centroid L	2255.13	4968.13	825.7
+P14	point3d	lateral habenula centroid R	2635.92	4973.42	844.26
+P15	point3d	blob Isocortex RSPv5	2376.98	4622.65	395.82
+P16	point3d	blob Isocortex RSPv5	2572.52	4625.36	405.36
+P17	point3d	blob P PG	1895.01	3834.58	1573.78
+P18	point3d	blob P PG	2924.18	3848.88	1623.95
+P19	point3d	image MY VCO	1312.61	3289.65	1363.41
+P20	point3d	image MY MY	3535.6	3320.52	1471.76
+P21	point3d	image P PB	2009.82	2978.8	974.66
+P22	point3d	image P PB	2884.68	2977.31	1017.41
+P23	point3d	blob CB DN	1359.31	2740.77	1163.86
+P24	point3d	blob CB DN	3520.55	2770.78	1269.2
+P25	point3d	blob MY DCO	1630.18	2445.59	1152.72
+P26	point3d	blob MY DCO	3245.96	2468.03	1231.48
+P27	point3d	blob CB IP	1519.35	2399.14	948.38
+P28	point3d	blob CB IP	3392.42	2425.15	1039.68
+P29	point3d	blob CB FN	1906.24	2272.23	881.87
+P30	point3d	blob CB FN	3017.73	2287.67	936.05
+BC1-L	barrel	barrel C1 L	1085.72	5108.04	362.35
+BC2-L	barrel	barrel C2 L	1085.72	5108.04	362.35
+BC3-L	barrel	barrel C3 L	1085.72	5108.04	362.35
+BD1-L	barrel	barrel D1 L	1085.72	5108.04	362.35
+BD2-L	barrel	barrel D2 L	1085.72	5108.04	362.35
+BE1-L	barrel	barrel E1 L	1085.72	5108.04	362.35
+BB1-L	barrel	barrel B1 L	1085.72	5108.04	362.35
+Bbeta-L	barrel	barrel beta L	1085.72	5108.04	362.35
+BC1-R	barrel	barrel C1 R	3854.16	5146.49	497.29
+BC2-R	barrel	barrel C2 R	3854.16	5146.49	497.29
+BC3-R	barrel	barrel C3 R	3854.16	5146.49	497.29
+BD1-R	barrel	barrel D1 R	3854.16	5146.49	497.29
+BD2-R	barrel	barrel D2 R	3854.16	5146.49	497.29
+BE1-R	barrel	barrel E1 R	3854.16	5146.49	497.29
+BB1-R	barrel	barrel B1 R	3854.16	5146.49	497.29
+Bbeta-R	barrel	barrel beta R	3854.16	5146.49	497.29
+Hcrest-L	hippo	hippocampus crest L	2073.67	4661.41	619.85
+Htip-upper-L	hippo	hippocampus tip-upper L	1570.61	4655.39	575.39
+Htip-lower-L	hippo	hippocampus tip-lower L	1475.52	4652.13	610.63
+HCA3-end-L	hippo	hippocampus CA3-end L	1660.77	4654.7	619.65
+HCA1-CA2-L	hippo	hippocampus CA1-CA2 L	1050.47	4643.81	639.74
+Hcrest-R	hippo	hippocampus crest R	2855.83	4672.27	657.97
+Htip-upper-R	hippo	hippocampus tip-upper R	3351.07	4680.12	662.18
+Htip-lower-R	hippo	hippocampus tip-lower R	3451.51	4679.58	706.94
+HCA3-end-R	hippo	hippocampus CA3-end R	3266.26	4677.0	697.91
+HCA1-CA2-R	hippo	hippocampus CA1-CA2 R	3524.99	4681.73	687.26
+Bd1-L	border	MOp/SSp border 1 L	1724.25	5871.05	314.79
+Bd2-L	border	MOp/SSp border 2 L	1402.48	6281.25	468.72
+Bd3-L	border	MOp/SSp border 3 L	1149.97	6594.3	679.89
+Bd1-R	border	MOp/SSp border 1 R	3206.73	5878.31	380.51
+Bd2-R	border	MOp/SSp border 2 R	3512.27	6310.55	571.56
+Bd3-R	border	MOp/SSp border 3 R	3743.46	6630.32	806.31
+Q01-L	probe	layer probe 1 (MOs, L)	2198.6	6761.14	404.4
+Q02-L	probe	layer probe 2 (ENTm, L)	1156.93	3744.39	1498.55
+Q03-L	probe	layer probe 3 (RSPagl, L)	2036.21	3783.41	146.3
+Q04-L	probe	layer probe 4 (AIv, L)	1009.17	6247.49	1313.27
+Q05-L	probe	layer probe 5 (AUDd, L)	714.09	4765.03	559.31
+Q06-L	probe	layer probe 6 (SSp-ll, L)	1722.7	5329.66	225.75
+Q07-L	probe	layer probe 7 (VISpl, L)	1104.77	3256.92	563.05
+Q08-L	probe	layer probe 8 (AId, L)	1633.2	7352.02	970.19
+Q09-L	probe	layer probe 9 (SSp-m, L)	1126.24	6270.64	594.79
+Q10-L	probe	layer probe 10 (AIp, L)	608.08	4907.09	1250.52
+Q11-R	probe	layer probe 11 (VISp, R)	3830.56	3808.75	506.1
+Q12-R	probe	layer probe 12 (FRP, R)	2649.76	7586.01	705.91
+Q13-R	probe	layer probe 13 (AIp, R)	3985.15	5824.18	1475.07
+Q14-R	probe	layer probe 14 (MOs, R)	2629.69	5480.34	235.72
+Q15-R	probe	layer probe 15 (ENTm, R)	3662.63	3728.15	1548.0
+Q16-R	probe	layer probe 16 (SSp-n, R)	3885.87	5591.8	608.44
+Q17-R	probe	layer probe 17 (TEa, R)	4399.19	4512.84	1086.59
+Q18-R	probe	layer probe 18 (MOp, R)	3660.3	6921.98	952.85
+Q19-R	probe	layer probe 19 (RSPd, R)	2755.81	3943.52	180.26
+Q20-R	probe	layer probe 20 (ACAv, R)	2560.77	6230.81	771.44
