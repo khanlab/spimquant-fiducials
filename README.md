@@ -67,3 +67,14 @@ Allen ontology from `api.brain-map.org/api/v2/structure_graph_download/1.json`.
   (except RSP) and hippocampus are empty; hindbrain/cerebellum dominate.
 - Brain-extreme points (olfactory bulb tip, dorsal extreme) are poorly localised
   and prone to damage in SPIM.
+
+## Cytoarchitecture feasibility (`cyto_feasibility.py`)
+Full-res YoPro crops from a registered SPIMquant subject (test_mind_4x, AS40F2,
+1.625x1.625x2.75 um), with the subject-space atlas (level 5) overlaid:
+- `out/cyto_AS40F2_coronal.png`: barrel field, MOp/SSp border, dorsal DG (level 0, 16 um slabs)
+- `out/cyto_AS40F2_density_bfd_tangential.png`: barrel field tangential to the local
+  atlas L4 sheet at several depths (level 1, 40 um slab, 12 um smoothing). Barrels are
+  clear 40 um from the atlas L4 centre.
+- `out/cyto_AS40F2_bfd_tangential.png`: the same, 16 um slabs with label overlay
+
+The level-5 NIfTI voxel order matches the .ims array order exactly (r = 1.0), and channel 2 is YoPro.
