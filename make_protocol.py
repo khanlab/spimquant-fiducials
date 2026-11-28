@@ -111,12 +111,19 @@ def thumb(img, aff, mm, half_mm=1.0, px=110):
     pad = np.pad(img, h)
     q = p + h
     fig, axs = plt.subplots(1, 3, figsize=(3 * px / 100, px / 100), dpi=100)
-    for ax, (drop, nm) in zip(axs, [(0, "sag"), (1, "cor"), (2, "ax")]):
+    # same order and convention as the landmark page: coronal (L-R, I-S),
+    # sagittal (P-A, I-S), axial (L-R, P-A)
+    for ax, (drop, nm, edges) in zip(axs, [(1, "cor", "LRSI"), (0, "sag", "PASI"), (2, "ax", "LRAP")]):
         sl = [slice(c - h, c + h + 1) for c in q]
         sl[drop] = q[drop]
         ax.imshow(pad[tuple(sl)].T, origin="lower", cmap="gray", vmin=0, vmax=1)
         ax.plot(h, h, "+", color="lime", ms=8, mew=1.2)
         ax.text(2, 2 * h - 4, nm, color="yellow", fontsize=6, va="top")
+        kw = dict(color="#5aa0ff", fontsize=6, fontweight="bold", ha="center", va="center")
+        ax.text(3, h, edges[0], **kw)
+        ax.text(2 * h - 3, h, edges[1], **kw)
+        ax.text(h, 2 * h - 3, edges[2], **kw)
+        ax.text(h, 3, edges[3], **kw)
         ax.axis("off")
     fig.subplots_adjust(0, 0, 1, 1, 0.02, 0)
     buf = io.BytesIO()
