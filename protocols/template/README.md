@@ -34,3 +34,17 @@ there). The selection prefers data-driven points where a named one is nearby (e.
 dorsal third ventricle candidate S001 over fTRE's, the median preoptic point over the
 anterior commissure); swap by hand if a named landmark is easier to define. Definitions of
 the shared candidates are placeholders.
+
+## Editing a protocol (new revisions)
+
+Derived protocols are made in the mind-spim-qc page (branch `landmarks`, docs/landmarks.md,
+"Making and editing template protocols"): open `tpl-ABAv3_anat.nii.gz` there, take the
+alignment from its header, load a protocol here and tick "Edit the protocol". Move, add,
+remove and rename landmarks, edit definitions and views, redraw thumbnails, then "Save
+revision". The saved file carries `revision`, `derived_from` (parent id, revision, sha256),
+a `changes` log, `aliases` for renamed ids, and `template_image` / `template_sha256`. Commit
+it here, replacing the file of the same id (git keeps the earlier revisions), or under a new
+id for a new protocol.
+
+3D Slicer markups placed on the template (`.mrk.json` / `.fcsv`, one or many files) load in
+the same page as a new protocol; draw its thumbnails in the editor and save it.
