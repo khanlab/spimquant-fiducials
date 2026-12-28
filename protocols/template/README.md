@@ -48,3 +48,14 @@ id for a new protocol.
 
 3D Slicer markups placed on the template (`.mrk.json` / `.fcsv`, one or many files) load in
 the same page as a new protocol; draw its thumbnails in the editor and save it.
+
+## `cerebellum-folds`
+
+`tpl-ABAv3_desc-cerebellumfolds_landmarks.json`: 20 points on the white-matter edge of the
+cerebellar folds, to correct the warp between a stain template (e.g. vachtchatyopro) and ABAv3.
+Made by `make_cerebellum_protocol.py` from the ABAv3 lobule labels; revision 1 is a suggestion,
+to be checked by eye with "Edit the protocol" in mind-spim-qc. `use` is `fit` (15 points that
+drive the correction) or `check` (5 kept out, to test it).
+
+To place it on a stain template, open `tpl-<name>_stain-YoPro_SPIM.nii.gz`. The SPIMquant cohort
+templates share the world frame of ABAv3, so choose "Image is the template" in step 2.
